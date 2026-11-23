@@ -1,0 +1,179 @@
+{
+  "dataset_size": 5,
+  "total_raw_sources": 13,
+  "total_independent_clusters": 7,
+  "circular_redundancy_reduction_rate_pct": 46.15,
+  "s2_false_confirmation_cases": 1,
+  "s3_false_confirmation_cases": 0,
+  "module_latencies_seconds": {
+    "M1_Planning": 0.977,
+    "M2_Search": 0.245,
+    "M3_Extraction": 0.0814,
+    "M4_Claims": 0.1201,
+    "M5_Graph": 0.0049,
+    "M6_Stamp": 0.0
+  },
+  "total_pipeline_latency_seconds": 1.4284,
+  "hardware_environment": {
+    "cpu": "Intel(R) Core(TM) i7-13650HX (14 cores / 20 threads)",
+    "ram_gb": 16.0,
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU (8 GB GDDR6 VRAM)",
+    "llm_engine": "Ollama / Qwen2.5-7B-Instruct (4-bit Q4_K_M)",
+    "docker_engine": "SearXNG (v1.0.0 JSON API) + Redis"
+  },
+  "cases": [
+    {
+      "qid": "Q1_CIRCULAR",
+      "question": "Did SpaceX successfully deploy the latest Starlink v2-mini batch on November 15, 2026?",
+      "type": "Dairesel Raporlama (Basın Bülteni Sendikasyonu)",
+      "raw_sources": 5,
+      "independent_clusters": 1,
+      "clusters": [
+        {
+          "cluster_id": "cluster_1",
+          "size": 5,
+          "nodes": [
+            "doc1_spacex",
+            "doc5_astronomyblog",
+            "doc4_gadgetdaily",
+            "doc3_spacenews_reprint",
+            "doc2_techwire"
+          ],
+          "root_source": "doc1_spacex",
+          "root_url": "https://www.spacex.com/launches/starlink-v2-nov15"
+        }
+      ],
+      "pairwise_similarities": {
+        "doc1_spacex <-> doc2_techwire": 0.9141,
+        "doc1_spacex <-> doc3_spacenews_reprint": 0.5391,
+        "doc1_spacex <-> doc4_gadgetdaily": 0.5391,
+        "doc1_spacex <-> doc5_astronomyblog": 0.2969,
+        "doc2_techwire <-> doc3_spacenews_reprint": 0.5156,
+        "doc2_techwire <-> doc4_gadgetdaily": 0.5078,
+        "doc2_techwire <-> doc5_astronomyblog": 0.2812,
+        "doc3_spacenews_reprint <-> doc4_gadgetdaily": 0.6875,
+        "doc3_spacenews_reprint <-> doc5_astronomyblog": 0.3516,
+        "doc4_gadgetdaily <-> doc5_astronomyblog": 0.3594
+      },
+      "s2_baseline_stamp": "TEYİTLİ",
+      "s3_proposed_stamp": "TEK KAYNAKLI",
+      "reduction_rate_percent": 80.0
+    },
+    {
+      "qid": "Q2_CROSS_VERIFIED",
+      "question": "Has the James Webb Space Telescope detected atmospheric methane on exoplanet K2-18b confirmed by peer-reviewed studies?",
+      "type": "Çapraz Teyitli Çoklu Bağımsız Kaynak",
+      "raw_sources": 3,
+      "independent_clusters": 2,
+      "clusters": [
+        {
+          "cluster_id": "cluster_1",
+          "size": 1,
+          "nodes": [
+            "doc2_1_nasa"
+          ],
+          "root_source": "doc2_1_nasa",
+          "root_url": "https://www.nasa.gov/universe/webb-discovers-methane-k2-18b"
+        },
+        {
+          "cluster_id": "cluster_2",
+          "size": 2,
+          "nodes": [
+            "doc2_3_esa",
+            "doc2_2_nature"
+          ],
+          "root_source": "doc2_2_nature",
+          "root_url": "https://www.nature.com/articles/s41586-024-astronomy-k218b"
+        }
+      ],
+      "pairwise_similarities": {
+        "doc2_1_nasa <-> doc2_2_nature": 0.0625,
+        "doc2_1_nasa <-> doc2_3_esa": 0.0,
+        "doc2_2_nature <-> doc2_3_esa": 0.0
+      },
+      "s2_baseline_stamp": "TEYİTLİ",
+      "s3_proposed_stamp": "TEYİTLİ",
+      "reduction_rate_percent": 33.33
+    },
+    {
+      "qid": "Q3_CONTRADICTORY",
+      "question": "Is the global semiconductor manufacturing growth rate projected to decline in Q4 2026?",
+      "type": "Çelişkili İddia",
+      "raw_sources": 2,
+      "independent_clusters": 2,
+      "clusters": [
+        {
+          "cluster_id": "cluster_1",
+          "size": 1,
+          "nodes": [
+            "doc3_1_analystA"
+          ],
+          "root_source": "doc3_1_analystA",
+          "root_url": "https://semianalysis.org/q4-forecast-growth-decline"
+        },
+        {
+          "cluster_id": "cluster_2",
+          "size": 1,
+          "nodes": [
+            "doc3_2_analystB"
+          ],
+          "root_source": "doc3_2_analystB",
+          "root_url": "https://trendforce-insights.com/semiconductor-q4-expansion"
+        }
+      ],
+      "pairwise_similarities": {
+        "doc3_1_analystA <-> doc3_2_analystB": 0.0078
+      },
+      "s2_baseline_stamp": "TEYİTLİ",
+      "s3_proposed_stamp": "ÇELİŞKİLİ",
+      "reduction_rate_percent": 0.0
+    },
+    {
+      "qid": "Q4_UNVERIFIED",
+      "question": "Has an archaeological expedition discovered a 15,000-year-old subterranean metallic chamber at Gobeklitepe?",
+      "type": "Doğrulanamayan / Asılsız İddia",
+      "raw_sources": 1,
+      "independent_clusters": 1,
+      "clusters": [
+        {
+          "cluster_id": "cluster_1",
+          "size": 1,
+          "nodes": [
+            "doc4_1_tabloid"
+          ],
+          "root_source": "doc4_1_tabloid",
+          "root_url": "https://mysterytabloid.buzz/gobeklitepe-metallic-chamber"
+        }
+      ],
+      "pairwise_similarities": {},
+      "s2_baseline_stamp": "TEK KAYNAKLI",
+      "s3_proposed_stamp": "DOĞRULANAMADI",
+      "reduction_rate_percent": 0.0
+    },
+    {
+      "qid": "Q5_CONTROL",
+      "question": "Does Python 3.13 officially support experimental Free-Threaded (No-GIL) execution mode?",
+      "type": "Kontrol Vakası",
+      "raw_sources": 2,
+      "independent_clusters": 1,
+      "clusters": [
+        {
+          "cluster_id": "cluster_1",
+          "size": 2,
+          "nodes": [
+            "doc5_2_realpython",
+            "doc5_1_pythonorg"
+          ],
+          "root_source": "doc5_1_pythonorg",
+          "root_url": "https://docs.python.org/3.13/whatsnew/3.13.html"
+        }
+      ],
+      "pairwise_similarities": {
+        "doc5_1_pythonorg <-> doc5_2_realpython": 0.0156
+      },
+      "s2_baseline_stamp": "TEYİTLİ",
+      "s3_proposed_stamp": "TEK KAYNAKLI",
+      "reduction_rate_percent": 50.0
+    }
+  ]
+}
