@@ -1,0 +1,20 @@
+# SearXNG yapılandırması (OEC-1060 OSINT ajanı)
+# Varsayılan ayarları kullanır, yalnızca ajanın ihtiyaç duyduklarını değiştirir.
+use_default_settings: true
+
+general:
+  instance_name: "OEC-1060 OSINT SearXNG"
+
+server:
+  # Gerçek anahtar docker-compose üzerinden SEARXNG_SECRET ortam değişkeniyle verilir.
+  secret_key: "degistir-bunu-env-ile-ver"
+  # Yerel kullanım: hız sınırlayıcı kapalı (ajan kısa sürede çok sorgu atar)
+  limiter: false
+  image_proxy: false
+
+search:
+  safe_search: 0
+  # Ajanın kullanacağı JSON API'si varsayılan olarak kapalıdır; burada açılır.
+  formats:
+    - html
+    - json
