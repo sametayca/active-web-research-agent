@@ -1,27 +1,13 @@
-version: '3.8'
-
 services:
   searxng:
     image: searxng/searxng:latest
     container_name: osint_searxng
     ports:
-      - "8080:8080"
+      - "127.0.0.1:8888:8080"
     volumes:
-      - ./searxng:/etc/searxng:rw
+      - ./searxng/settings.yml:/etc/searxng/settings.yml:ro
     environment:
-      - SEARXNG_BASE_URL=http://localhost:8080/
-      - SEARXNG_SECRET=oec1060_secret_key_osint_2026
-    restart: unless-stopped
-    cap_drop:
-      - ALL
-    cap_add:
-      - CHOWN
-      - SETGID
-      - SETUID
-
-  redis:
-    image: redis:alpine
-    container_name: osint_redis
-    ports:
-      - "6379:6379"
+      - SEARXNG_BASE_URL=http://localhost:8888/
+      # Gizli anahtar .env dosyasından okunur (.env git'e eklenmez, bkz. .env.example)
+      - SEARXNG_SECRET=${SEARXNG_SECRET:?.env dosyasinda SEARXNG_SECRET tanimlayin}
     restart: unless-stopped

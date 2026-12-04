@@ -3,7 +3,7 @@ from pydantic import BaseModel, Field
 
 class AgentConfig(BaseModel):
     # Arama Yapılandırması
-    searxng_url: str = Field(default="http://localhost:8080/search")
+    searxng_url: str = Field(default="http://localhost:8888/search")
     max_search_results: int = Field(default=10)
     timeout_seconds: float = Field(default=10.0)
     
@@ -12,7 +12,10 @@ class AgentConfig(BaseModel):
     backbone_model: str = Field(default="qwen2.5:7b-instruct-q4_K_M")
     fallback_model: str = Field(default="llama3.1:8b-instruct-q4_K_M")
     temperature: float = Field(default=0.1)
-    
+    llm_seed: int = Field(default=42)  # Tekrarlanabilir LLM çıktıları için sabit tohum
+    # İlk istekte model GPU'ya yüklenir (~10-30 sn); bu yüzden süre cömert tutulur.
+    llm_timeout_seconds: float = Field(default=120.0)
+
     # MinHash & Benzerlik Eşikleri (M5)
     minhash_num_perm: int = Field(default=128)
     shingle_k: int = Field(default=3)

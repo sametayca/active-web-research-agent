@@ -81,7 +81,7 @@ Yapılan ön çalışma ve kıyaslama deneyleri aşağıdaki fiziksel ortamda ko
 * **Bellek (RAM):** 16 GB DDR5 4800 MHz
 * **Grafik Birimi (GPU):** NVIDIA GeForce RTX 4060 Laptop GPU (8 GB GDDR6 VRAM, TGP: 140W)
 * **İşletim Sistemi:** Windows 11 Home x64
-* **Konteyner Altyapısı:** Docker Desktop 29.x (SearXNG + Redis)
+* **Konteyner Altyapısı:** Docker Desktop 29.x (SearXNG)
 * **Yerel LLM:** Ollama — `Qwen2.5-7B-Instruct-q4_K_M` (4.7 GB VRAM tüketimi)
 
 ---
@@ -101,13 +101,21 @@ venv\Scripts\activate      # Windows
 pip install -r requirements.txt
 ```
 
-### 3. Docker Servislerini Başlatın (SearXNG & Redis)
+### 3. SearXNG Arama Motorunu Başlatın (Docker)
+`.env.example` dosyasını `.env` adıyla kopyalayın ve `SEARXNG_SECRET` için rastgele uzun bir değer yazın. Ardından:
 ```bash
-docker-compose up -d
+docker compose up -d
 ```
-*SearXNG arayüzü `http://localhost:8080` adresinden erişilebilir hale gelecektir.*
+*SearXNG `http://localhost:8888` adresinde çalışır (JSON API `searxng/settings.yml` ile açılır).*
 
-### 4. Pilot Deneyleri ve Ölçümleri Çalıştırın
+### 4. Yerel LLM'i Hazırlayın (Ollama)
+[Ollama](https://ollama.com) kurulduktan sonra modeli indirin:
+```bash
+ollama pull qwen2.5:7b-instruct-q4_K_M
+```
+*Not: Arama (M2) veya LLM (M1) erişilemezse ajan artık sahte veri üretmez, açık hata verir.*
+
+### 5. Pilot Deneyleri ve Ölçümleri Çalıştırın
 ```bash
 python run_pilot.py
 ```
