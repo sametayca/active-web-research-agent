@@ -81,8 +81,9 @@ Yapılan ön çalışma ve kıyaslama deneyleri aşağıdaki fiziksel ortamda ko
 * **Bellek (RAM):** 16 GB DDR5 4800 MHz
 * **Grafik Birimi (GPU):** NVIDIA GeForce RTX 4060 Laptop GPU (8 GB GDDR6 VRAM, TGP: 140W)
 * **İşletim Sistemi:** Windows 11 Home x64
-* **Konteyner Altyapısı:** Docker Desktop 29.x (SearXNG)
-* **Yerel LLM:** Ollama — `Qwen2.5-7B-Instruct-q4_K_M` (4.7 GB VRAM tüketimi)
+* **Depolama:** 512 GB NVMe SSD
+* **Konteyner Altyapısı:** Docker Desktop 29.1 (SearXNG 2026.12.3)
+* **Yerel LLM:** Ollama — `Qwen2.5-7B-Instruct-q4_K_M` (ölçülen VRAM: 4,6 GB; Ollama 0.40.21)
 
 ---
 
@@ -115,23 +116,30 @@ ollama pull qwen2.5:7b-instruct-q4_K_M
 ```
 *Not: Arama (M2) veya LLM (M1) erişilemezse ajan artık sahte veri üretmez, açık hata verir.*
 
-### 5. Pilot Deneyleri ve Ölçümleri Çalıştırın
+### 5. Ön Deneyi Çalıştırın (canlı web)
 ```bash
-python run_pilot.py
+python scripts/on_deney.py            # M1 -> M2 -> M3 -> M5, 5 gerçek soru
+python scripts/on_deney_sekiller.py   # JSON'dan şekilleri üretir
 ```
-*Betiğin koşturulmasıyla pilot veri kümesindeki 5 senaryo işletilecek; gecikme ölçümleri, MinHash benzerlik matrisi (`sekil_on_bulgu_matris.png`) ve bağımlılık grafiği (`sekil_on_bulgu_grafik.png`) `data/pilot_results/` altına otomatik üretilecektir.*
+*Sonuçlar `data/on_deney/` altına JSON ve PNG olarak yazılır; ham sayfalar `data/warc_snapshots/` altında WARC olarak saklanır (depoya eklenmez). Canlı web değiştiği için aynı komut farklı günlerde farklı sayfalar döndürebilir; tekrarlanabilirlik WARC arşivleri üzerinden sağlanır.*
+
+> **Not:** `run_pilot.py` elle yazılmış **sentetik** belgelerle çalışan bir mantık testidir (ör. uydurma `techwire.com` sayfaları). Gerçek web bulgusu değildir ve raporlarda deney sonucu olarak kullanılmamalıdır.
 
 ---
 
-## 📊 İlk Ön Bulgular Özeti
+## 📊 Ö7 Ön Deney Özeti (06.12.2026, canlı web)
 
-| Ölçüt / Metrik | Temel Sistem (S2 - Çoğunluk Oyu) | Önerilen Prototip (S3 - M5 Grafiği) |
-| :--- | :---: | :---: |
-| **Toplam Ham Sayfa Sayısı** | 13 | 13 |
-| **Bağımsız Karar Kümesi** | 13 *(Her sayfa bağımsız sayıldı)* | **7** *(Dairesel kopyalar birleştirildi)* |
-| **Gereksiz Veri İndirgeme Oranı** | %0.0 | **%46.15** |
-| **Hatalı "TEYİTLİ" Damgası Vakası** | 1 *(Basın bülteni sendikasyonu)* | **0** *(Doğru biçimde [TEK KAYNAKLI] damgalandı)* |
-| **Boru Hattı Uçtan Uca Gecikme** | ~0.85 sn | **1.42 sn** *(Kabul edilebilir ek yük)* |
+5 soru (2 Türkçe, 3 İngilizce), soru başına en fazla 8 sayfa. Etiketli test kümesi henüz olmadığı için **doğruluk ölçülmemiştir**; aşağıdakiler altyapı ölçümleridir.
+
+| Ölçüm | Değer |
+| :--- | :--- |
+| LLM üretim hızı (Qwen2.5-7B, Q4_K_M, RTX 4060) | 46,6–53,0 token/sn; ilk yükleme 9,6 sn; VRAM 4,6 GB |
+| M1 sorgu üretimi | ort. 3,7 sn / soru (3–4 sorgu) |
+| M2 SearXNG araması | ort. 3,1 sn / sorgu; Google News, DuckDuckGo News, Reuters motorları yanıt vermedi |
+| M3 sayfa getirme + çıkarım | 40 sayfanın 28'i HTTP 200, 21'inden kullanılabilir metin; 10 adet HTTP 403, 6 PDF |
+| Uçtan uca süre | ort. 27,7 sn / soru (21,4–41,3 sn) |
+
+Bulunan sorunlar ve düzeltmeler: M1'in sorgu başındaki yılı silmesi (düzeltildi), M3'ün PDF baytlarını metin sanması (düzeltildi), M5'teki K4 kuralının marka adı geçmesini atıf sayması (Bahar'da ele alınacak).
 
 ---
 

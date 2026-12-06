@@ -1,0 +1,1998 @@
+{
+  "run_started": "2026-12-06T22:31:21",
+  "config": {
+    "model": "qwen2.5:7b-instruct-q4_K_M",
+    "searxng_url": "http://localhost:8888/search",
+    "temperature": 0.1,
+    "seed": 42,
+    "k2_jaccard_threshold": 0.6,
+    "pages_per_question": 8,
+    "min_chars_for_m5": 300
+  },
+  "gpu_before": {
+    "used_mb": 0,
+    "total_mb": 8188,
+    "name": "NVIDIA GeForce RTX 4060 Laptop GPU"
+  },
+  "llm_benchmark": [
+    {
+      "wall_seconds": 13.098,
+      "load_seconds": 9.638,
+      "prompt_tokens": 62,
+      "output_tokens": 45,
+      "tokens_per_second": 51.43
+    },
+    {
+      "wall_seconds": 3.11,
+      "load_seconds": 0.025,
+      "prompt_tokens": 62,
+      "output_tokens": 45,
+      "tokens_per_second": 53.0
+    },
+    {
+      "wall_seconds": 3.233,
+      "load_seconds": 0.023,
+      "prompt_tokens": 62,
+      "output_tokens": 45,
+      "tokens_per_second": 46.6
+    }
+  ],
+  "gpu_model_loaded": {
+    "used_mb": 4643,
+    "total_mb": 8188,
+    "name": "NVIDIA GeForce RTX 4060 Laptop GPU"
+  },
+  "questions": [
+    {
+      "id": "S1",
+      "lang": "tr",
+      "question": "2026 yılı yaş çay alım fiyatı ne kadar olarak açıklandı?",
+      "m1": {
+        "queries": [
+          "yılı yaş çay alım fiyatı root facts",
+          "yılı yaş çay alım fiyatı resmi kaynaklar",
+          "yılı yaş çay alım fiyatı kontr veri kaynakları"
+        ],
+        "method": "llm",
+        "seconds": 3.503
+      },
+      "m2": {
+        "searches": [
+          {
+            "query": "yılı yaş çay alım fiyatı root facts",
+            "count": 10,
+            "unresponsive_engines": [
+              [
+                "duckduckgo news",
+                "access denied"
+              ],
+              [
+                "google news",
+                "access denied"
+              ],
+              [
+                "reuters",
+                "HTTP error"
+              ]
+            ],
+            "latency_seconds": 3.1423,
+            "urls": [
+              "https://caymer.erdogan.edu.tr/Files/ckFiles/caymer-erdogan-edu-tr/ADAN-ZYE-CAY.pdf",
+              "https://www.tkdk.gov.tr/Content/File/Yayin/Dergi/KirsalKalkinmaSayi-19.pdf",
+              "https://www.ktu.edu.tr/dosyalar/iibf_dkb2005.pdf",
+              "https://ziraat.isparta.edu.tr/assets/uploads/sites/138/files/tabkon-2019-ozet-bildiri-kitabi-13012020.pdf",
+              "https://webdosya.csb.gov.tr/db/cem/icerikler/collesmesozluk-20211108120304.pdf",
+              "https://tubitak.gov.tr/sites/default/files/2023-12/yesil_tyh_gubre_16082023.pdf",
+              "https://www.haberturk.com/2026-yas-cay-alim-fiyati-aciklandi-mi-yas-cay-alim-fiyati-ne-kadar-oldu-3884177",
+              "https://www.haberturk.com/yas-cay-alim-fiyati-2026-yas-cay-alim-fiyati-aciklandi-mi-yas-cay-kilogram-fiyati-ne-kadar-tarim-ve-orman-bakanligi-aciklamasi-3884260",
+              "https://www.haber3.com/ekonomi/2026-yili-yas-cay-alim-fiyati-belli-oldu-haberi-6255033",
+              "https://www.cumhuriyet.com.tr/ekonomi/2026-yili-yas-cay-alim-fiyati-35-tl-olarak-belirlendi-2503271"
+            ],
+            "engines": [
+              "google cse",
+              "google cse",
+              "google cse",
+              "google cse",
+              "google cse",
+              "google cse",
+              "bing news",
+              "bing news",
+              "bing news",
+              "bing news"
+            ]
+          },
+          {
+            "query": "yılı yaş çay alım fiyatı resmi kaynaklar",
+            "count": 10,
+            "unresponsive_engines": [
+              [
+                "duckduckgo news",
+                "Suspended: access denied"
+              ],
+              [
+                "google news",
+                "Suspended: access denied"
+              ],
+              [
+                "reuters",
+                "Suspended: HTTP error"
+              ]
+            ],
+            "latency_seconds": 2.8995,
+            "urls": [
+              "https://www.dha.com.tr/yerel-haberler/rize/merkez/caykur-genel-muduru-alimden-yas-cay-alim-fiyat-2448113",
+              "https://www.sondakika.com/ekonomi/haber-yas-cay-alim-fiyati-aciklandi-7",
+              "https://www.cumhuriyet.com.tr/ekonomi/caykur-dan-kuru-caya-bir-zam-daha-2026-nin-ucuncu-fiyat-artisi-yururluge-girdi-2518480",
+              "https://www.hurriyet.com.tr/yerel-haberler/rize/cay-alim-fiyati-ureticiyi-sevindirdi-41218015",
+              "https://www.sondakika.com/ekonomi/haber-yas-cay-alim-fiyati-aciklandi-6",
+              "https://www.aa.com.tr/tr/ekonomi/caykurun-birinci-surgun-yas-cay-alimlari-devam-ediyor/3962573",
+              "https://www.cnnturk.com/ekonomi/caykurdan-yas-cay-aciklamasi-150-bin-ton-alim-gerceklesti-3429317",
+              "https://arastirma.tarimorman.gov.tr/tepge/Belgeler/PDF%20%C3%9Cr%C3%BCn%20Raporlar%C4%B1/2025%20%C3%9Cr%C3%BCn%20Raporu/%C3%87ay%20%C3%9Cr%C3%BCn%20Raporu%202025-414%20TEPGE.pdf",
+              "https://www.cnnturk.com/ekonomi/cay-alim-fiyatlari-2026-yas-cay-alim-fiyati-ne-kadar-oldu-bakanlik-acikladi-3422226",
+              "https://www.ekonomigazetesi.com/sektor-haberleri/yas-cay-alim-fiyati-belli-oldu-79211"
+            ],
+            "engines": [
+              "bing news",
+              "bing news",
+              "bing news",
+              "bing news",
+              "bing news",
+              "bing news",
+              "bing news",
+              "google cse",
+              "google cse",
+              "google cse"
+            ]
+          },
+          {
+            "query": "yılı yaş çay alım fiyatı kontr veri kaynakları",
+            "count": 10,
+            "unresponsive_engines": [
+              [
+                "duckduckgo",
+                "CAPTCHA"
+              ],
+              [
+                "duckduckgo news",
+                "Suspended: access denied"
+              ],
+              [
+                "google news",
+                "Suspended: access denied"
+              ],
+              [
+                "reuters",
+                "HTTP error"
+              ]
+            ],
+            "latency_seconds": 2.9336,
+            "urls": [
+              "https://www.haberturk.com/yas-cay-alim-fiyati-2026-yas-cay-alim-fiyati-aciklandi-mi-yas-cay-kilogram-fiyati-ne-kadar-tarim-ve-orman-bakanligi-aciklamasi-3884260",
+              "https://www.sondakika.com/guncel/haber-2026-yili-yas-cay-alim-fiyati-kilogram-basina-35-19840154",
+              "https://www.aksam.com.tr/pusula/2026-yas-cay-alim-fiyati-aciklandi-mi-ne-zaman-aciklanacak-yas-cay-alim-fiyati-ne-kadar-kac-tl/haber-1659322",
+              "https://www.aksam.com.tr/pusula/2026-yas-cay-alim-fiyati-aciklandi-yas-cay-alim-fiyati-ne-kadar-kac-tl/haber-1666199",
+              "https://www.haber3.com/ekonomi/2026-yili-yas-cay-alim-fiyati-belli-oldu-haberi-6255033",
+              "https://www.haberler.com/haber/yas-cay-alim-fiyati-2026-kg-guncel-fiyat-yas-cay-19837928-haberi",
+              "https://aa.com.tr/tr/ekonomi/caykur-ureticiden-740-bin-tonu-askin-yas-cay-aldi/4124975",
+              "https://www.bloomberght.com/2026-yas-cay-alim-fiyati-aciklandi-3777426",
+              "https://www.ensonhaber.com/2026-yili-yas-cay-alim-fiyati-belli-oldu-h1534009",
+              "https://www.caykur.gov.tr/CMS/Design/Sources/Dosya/Yayinlar/1001.pdf"
+            ],
+            "engines": [
+              "bing news",
+              "bing news",
+              "bing news",
+              "bing news",
+              "bing news",
+              "bing news",
+              "brave.news",
+              "bing news",
+              "bing news",
+              "google cse"
+            ]
+          }
+        ],
+        "total_hits": 30,
+        "unique_urls": 28,
+        "seconds": 8.975
+      },
+      "m3": {
+        "attempted": 8,
+        "http_ok": 7,
+        "usable_text": 3,
+        "seconds": 28.023,
+        "pages": [
+          {
+            "url": "https://caymer.erdogan.edu.tr/Files/ckFiles/caymer-erdogan-edu-tr/ADAN-ZYE-CAY.pdf",
+            "status_code": 200,
+            "error": null,
+            "char_count": 0,
+            "metadata": {
+              "title": "",
+              "author": "",
+              "date": "",
+              "sitename": ""
+            },
+            "warc_bytes": 25129950,
+            "fetch_seconds": 4.0156,
+            "latency_seconds": 7.1157,
+            "text_head": ""
+          },
+          {
+            "url": "https://www.tkdk.gov.tr/Content/File/Yayin/Dergi/KirsalKalkinmaSayi-19.pdf",
+            "status_code": 200,
+            "error": null,
+            "char_count": 0,
+            "metadata": {
+              "title": "",
+              "author": "",
+              "date": "",
+              "sitename": ""
+            },
+            "warc_bytes": 39086837,
+            "fetch_seconds": 4.3744,
+            "latency_seconds": 9.2112,
+            "text_head": ""
+          },
+          {
+            "url": "https://www.ktu.edu.tr/dosyalar/iibf_dkb2005.pdf",
+            "status_code": 200,
+            "error": null,
+            "char_count": 133843,
+            "metadata": {
+              "title": "",
+              "author": "",
+              "date": "1999-02-22",
+              "sitename": ""
+            },
+            "warc_bytes": 27624367,
+            "fetch_seconds": 3.4,
+            "latency_seconds": 7.2999,
+            "text_head": "O�Eq~(��[�uQf�@t��#��Ԧk�B��s�k��Z$-�Şq�Ҡ`�a�O&���oi�k�pGFH>����yzp�u���+�Eߓ���<� {�\\���3�qE���RSh��J(��(��(��(���E�QEQE����1I�(��4�(��HERM\"�)�SH��iZiZ(�����������[��Ss��^\ng:rk\t��}k��}k1ӓP�t��=�J����Q2TL����%B�KO�Y*J)�D�P�QA�P�TL��څ��e�����e��TL�\n);�l*2(��ȦE ��M4Pi��h�RJ)M6��Sh�&iiE�4Pi3Fh��њ(�4f�(��"
+          },
+          {
+            "url": "https://ziraat.isparta.edu.tr/assets/uploads/sites/138/files/tabkon-2019-ozet-bildiri-kitabi-13012020.pdf",
+            "status_code": 200,
+            "error": null,
+            "char_count": 0,
+            "metadata": {
+              "title": "",
+              "author": "",
+              "date": "",
+              "sitename": ""
+            },
+            "warc_bytes": 2179333,
+            "fetch_seconds": 0.913,
+            "latency_seconds": 1.1851,
+            "text_head": ""
+          },
+          {
+            "url": "https://webdosya.csb.gov.tr/db/cem/icerikler/collesmesozluk-20211108120304.pdf",
+            "status_code": 0,
+            "error": "ConnectError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1010)",
+            "char_count": 0,
+            "metadata": {},
+            "warc_bytes": 0,
+            "fetch_seconds": 0.2963,
+            "latency_seconds": 0.2963,
+            "text_head": ""
+          },
+          {
+            "url": "https://tubitak.gov.tr/sites/default/files/2023-12/yesil_tyh_gubre_16082023.pdf",
+            "status_code": 200,
+            "error": null,
+            "char_count": 0,
+            "metadata": {
+              "title": "",
+              "author": "",
+              "date": "",
+              "sitename": ""
+            },
+            "warc_bytes": 2377849,
+            "fetch_seconds": 1.2338,
+            "latency_seconds": 1.529,
+            "text_head": ""
+          },
+          {
+            "url": "https://www.haberturk.com/2026-yas-cay-alim-fiyati-aciklandi-mi-yas-cay-alim-fiyati-ne-kadar-oldu-3884177",
+            "status_code": 200,
+            "error": null,
+            "char_count": 1813,
+            "metadata": {
+              "title": "2026 Yaş çay alım fiyatı açıklandı mı? Yaş çay alım fiyatı ne kadar oldu?",
+              "author": "Türker Üner",
+              "date": "2026-05-12",
+              "sitename": "Haberturk.com"
+            },
+            "warc_bytes": 19084,
+            "fetch_seconds": 0.6367,
+            "latency_seconds": 0.6868,
+            "text_head": "Yaş çay alımı fiyatı belli oldu! Yaş çay alım fiyatı ne kadar oldu?\nMilyonlarca çay üreticisinin merakla beklediği 2026 yaş çay alım fiyatı belli oldu. Tarım ve Orman Bakanlığı, yeni sezon için yaş çay alım bedelini açıkladı. Bakanlık tarafından yayımlanan basın açıklamasında, 2025 yılında yaş çay r"
+          },
+          {
+            "url": "https://www.haberturk.com/yas-cay-alim-fiyati-2026-yas-cay-alim-fiyati-aciklandi-mi-yas-cay-kilogram-fiyati-ne-kadar-tarim-ve-orman-bakanligi-aciklamasi-3884260",
+            "status_code": 200,
+            "error": null,
+            "char_count": 1688,
+            "metadata": {
+              "title": "YAŞ ÇAY ALIM FİYATI 2026: Yaş çay alım fiyatı açıklandı mı? Yaş çay kilogram fiyatı ne kadar oldu? Tarım ve Orman Bakanlığı açıklaması",
+              "author": "Erdem Alişarlı",
+              "date": "2026-05-13",
+              "sitename": "Haberturk.com"
+            },
+            "warc_bytes": 21533,
+            "fetch_seconds": 0.6541,
+            "latency_seconds": 0.6995,
+            "text_head": "Yaş çay alım fiyatları 2026: Yaş çay alım fiyatı açıklandı mı? Yaş çay kilogram fiyatı ne kadar?\nKaradenizli üreticilerin merakla beklediği 2026 yılı yaş çay alım fiyatına ilişkin gelişmeler gündemdeki yerini koruyor. Özellikle hasat sezonunun yaklaşmasıyla birlikte \"Yaş çay alım fiyatı açıklandı mı"
+          }
+        ]
+      },
+      "m5": {
+        "documents": 3,
+        "doc_index": {
+          "d3": "https://www.ktu.edu.tr/dosyalar/iibf_dkb2005.pdf",
+          "d7": "https://www.haberturk.com/2026-yas-cay-alim-fiyati-aciklandi-mi-yas-cay-alim-fiyati-ne-kadar-oldu-3884177",
+          "d8": "https://www.haberturk.com/yas-cay-alim-fiyati-2026-yas-cay-alim-fiyati-aciklandi-mi-yas-cay-kilogram-fiyati-ne-kadar-tarim-ve-orman-bakanligi-aciklamasi-3884260"
+        },
+        "edges": [
+          {
+            "a": "d7",
+            "b": "d8",
+            "relation": "K1_Publisher",
+            "weight": 1.0
+          }
+        ],
+        "edge_relations": {
+          "K1_Publisher": 1
+        },
+        "independent_clusters": 2,
+        "clusters": [
+          {
+            "cluster_id": "cluster_1",
+            "size": 1,
+            "nodes": [
+              "d3"
+            ],
+            "root_url": "https://www.ktu.edu.tr/dosyalar/iibf_dkb2005.pdf"
+          },
+          {
+            "cluster_id": "cluster_2",
+            "size": 2,
+            "nodes": [
+              "d8",
+              "d7"
+            ],
+            "root_url": "https://www.haberturk.com/2026-yas-cay-alim-fiyati-aciklandi-mi-yas-cay-alim-fiyati-ne-kadar-oldu-3884177"
+          }
+        ],
+        "pairwise_jaccard": {
+          "d3 <-> d7": 0.0,
+          "d3 <-> d8": 0.0,
+          "d7 <-> d8": 0.1797
+        },
+        "seconds": 0.7858
+      },
+      "total_seconds": 41.29
+    },
+    {
+      "id": "S2",
+      "lang": "tr",
+      "question": "Türkiye'de 2026 yılı için net asgari ücret ne kadar belirlendi?",
+      "m1": {
+        "queries": [
+          "Türkiye 2026 net asgari ücret resmi duyurusu",
+          "Türkiye net asgiri ücret Bakanlık bildiri",
+          "Türkiye net asgiri ücret işçi sendikaları yanıt",
+          "Türkiye net asgiri ücret muhalefet raporu"
+        ],
+        "method": "llm",
+        "seconds": 3.996
+      },
+      "m2": {
+        "searches": [
+          {
+            "query": "Türkiye 2026 net asgari ücret resmi duyurusu",
+            "count": 10,
+            "unresponsive_engines": [
+              [
+                "duckduckgo news",
+                "Suspended: access denied"
+              ],
+              [
+                "google news",
+                "Suspended: access denied"
+              ],
+              [
+                "reuters",
+                "HTTP error"
+              ]
+            ],
+            "latency_seconds": 3.1353,
+            "urls": [
+              "https://www.csgb.gov.tr/Media/gm2fekds/asgari-%C3%BCcret-2026.pdf",
+              "https://ticaret.gov.tr/haberler/2026-yili-asgari-ucretinin-fiyatlama-davranislarina-etkisine-iliskin-basin-aciklamasi",
+              "https://www.kariyer.net/ik-blog/2026-gunluk-brut-asgari-ucret-detaylari",
+              "https://tim.org.tr/tr/yeni-asgari-ucret-karari-yayinlandi",
+              "https://www.gercekhaberci.com/gundem/enag-verilerine-gore-asgari-ucretli-5-yilda-4-kat-fakirlesti/271984",
+              "https://www.fotomac.com.tr/haberler/2026/10/05/yeni-yilda-asgari-ucret-ne-kadar-olacak-iste-masadaki-rakamlar",
+              "https://bianet.org/haber/asgari-ucret-9-ayda-6-bin-828-tl-eridi-aclik-sinirinin-9-bin-725-lira-altina-indi-324128",
+              "https://www.sondakika.com/politika/haber-dervisoglu-iktidarin-turkiye-yi-asgari-ucret-cehen-20316295",
+              "https://t24.com.tr/yazarlar/murat-bati/2027-yilinda-asgari-ucret-ne-kadar-olacak,59642",
+              "https://yeniakit.com.tr/foto-galeri/asgari-ucret-icin-net-rakam-verdi-188081"
+            ],
+            "engines": [
+              "google cse",
+              "google cse",
+              "google cse",
+              "google cse",
+              "bing news",
+              "bing news",
+              "bing news",
+              "bing news",
+              "bing news",
+              "brave.news"
+            ]
+          },
+          {
+            "query": "Türkiye net asgiri ücret Bakanlık bildiri",
+            "count": 10,
+            "unresponsive_engines": [
+              [
+                "bing news",
+                "parsing error"
+              ],
+              [
+                "duckduckgo news",
+                "Suspended: access denied"
+              ],
+              [
+                "google news",
+                "Suspended: access denied"
+              ],
+              [
+                "reuters",
+                "Suspended: HTTP error"
+              ]
+            ],
+            "latency_seconds": 2.9519,
+            "urls": [
+              "https://www.csgb.gov.tr/haberler/2026-yilinda-gecerli-olacak-yeni-asgari-ucret-28-bin-75-lira-olarak-belirlendi",
+              "https://csgb.gov.tr/yayinlar/calisma-hayati-istatistikleri-e-bulteni/agustos-2026/ucret-ve-sendikal-istatistikler.html",
+              "https://ticaret.gov.tr/haberler/2026-yili-asgari-ucretinin-fiyatlama-davranislarina-etkisine-iliskin-basin-aciklamasi",
+              "https://www.csgb.gov.tr/haberler/bakan-isikhan-tisk-ortak-yarinlar-2026-odul-torenine-katildi",
+              "https://www.csgb.gov.tr/cgm/haberler/24-12-2024",
+              "https://www.csgb.gov.tr/isggm/tr/haberler/20-06-2023",
+              "https://www.csgb.gov.tr/cgm/haberler/18122025",
+              "https://www.cottgroup.com/tr/blog/calisma-hayati/item/asgari-ucret-nedir-asgari-ucret-ne-kadar-2026",
+              "https://www.csgb.gov.tr/Media/gm2fekds/asgari-%C3%BCcret-2026.pdf",
+              "https://www.csgb.gov.tr/poco-pages/asgari-ucret"
+            ],
+            "engines": [
+              "google cse",
+              "google cse",
+              "google cse",
+              "google cse",
+              "google cse",
+              "google cse",
+              "google cse",
+              "google cse",
+              "duckduckgo",
+              "duckduckgo"
+            ]
+          },
+          {
+            "query": "Türkiye net asgiri ücret işçi sendikaları yanıt",
+            "count": 10,
+            "unresponsive_engines": [
+              [
+                "duckduckgo news",
+                "Suspended: access denied"
+              ],
+              [
+                "google news",
+                "Suspended: access denied"
+              ],
+              [
+                "reuters",
+                "HTTP error"
+              ]
+            ],
+            "latency_seconds": 3.0635,
+            "urls": [
+              "https://www.turkis.org.tr/turk-isten-asgari-ucret-kitabi",
+              "https://www.facebook.com/kamu.cal.sann/posts/%C3%A7al%C4%B1%C5%9Fma-hayat%C4%B1nda-g%C3%BCndem-asgari-%C3%BCcret-t%C3%BCrkiye-i%C5%9F%C3%A7i-sendikalar%C4%B1-konfederasyonu-to/1789521249459849",
+              "https://www.evrensel.net/haber/6012630/turk-is-baskani-atalay-komisyonun-bu-yapisiyla-toplantiya-katilmamizin-anlami-yok",
+              "https://www.aa.com.tr/tr/ekonomi/asgari-ucret-gorusmelerinde-gozler-turk-isin-kararinda/4142686",
+              "https://www.tgrthaber.com/ekonomi/asgari-ucret-toplantisi-ne-zaman-2027-asgari-ucret-ne-zaman-aciklanacak-nasil-belir-3374743",
+              "https://birgun.net/makale/asgari-ucrette-yine-ayni-senaryo-mu-749980",
+              "https://www.cumhuriyet.com.tr/yazarlar/olaylar-ve-gorusler/asgari-ucrette-ayni-senaryo-mu-sukru-karaman-2561488",
+              "https://www.haber3.com/guncel/asgari-ucret-memur-ve-emekli-zamlari-oncesi-son-aclik-ve-yoksulluk-sinirlari-aciklandi-haberi-6270141",
+              "https://cumhuriyet.com.tr/ekonomi/askon-genel-baskani-asgari-ucret-beklentisini-acikladi-yuzde-30-adil-olur-bu-geminin-yuzmesi-gerekiyor-2562393",
+              "https://bigpara.hurriyet.com.tr/haberleri/asgari-ucret-ne-kadar-olacak"
+            ],
+            "engines": [
+              "google cse",
+              "google cse",
+              "google cse",
+              "google cse",
+              "bing news",
+              "brave.news",
+              "bing news",
+              "bing news",
+              "brave.news",
+              "bing news"
+            ]
+          },
+          {
+            "query": "Türkiye net asgiri ücret muhalefet raporu",
+            "count": 10,
+            "unresponsive_engines": [
+              [
+                "duckduckgo news",
+                "Suspended: access denied"
+              ],
+              [
+                "google news",
+                "Suspended: access denied"
+              ],
+              [
+                "reuters",
+                "Suspended: HTTP error"
+              ]
+            ],
+            "latency_seconds": 2.9728,
+            "urls": [
+              "https://bianet.org/haber/turk-isten-asgari-ucret-kitabi-dokuz-kararin-altisi-iscilerin-onayi-olmadan-alindi-325986",
+              "https://www.aturkiye.com/gundem-haberleri/29284658/turk-isten-asgari-ucret-tespit-komisyonu-raporu-yapi-degismeden-masaya-yokuz",
+              "https://www.turkis.org.tr/wp-content/uploads/2026/12/Web-Asgari-Ucret.pdf",
+              "https://ehp.org.tr/aciklama/273/yuzde-27lik-asgari-ucret-zammi-tum-ucret-arti",
+              "https://www.instagram.com/reel/DghKcbZOcvq",
+              "https://www.numedya24.tv/asgari-ucret-icin-hangi-siyasi-parti-ne-kadar-oneriyor",
+              "https://www.bbc.com/turkce/articles/cx2nl8j8kg6o",
+              "https://www.instagram.com/reel/Dgce8JqFL2z",
+              "https://www.memurlar.net/haber/1154413/asgari-ucret-ortalama-ucret-haline-geliyor.html",
+              "https://www.paraanaliz.com/haberler/asgari-ucret-ve-emekli-zammini-fon-vurgunu-mu-belirleyecek"
+            ],
+            "engines": [
+              "google cse",
+              "google cse",
+              "google cse",
+              "google cse",
+              "google cse",
+              "google cse",
+              "google cse",
+              "google cse",
+              "bing news",
+              "bing news"
+            ]
+          }
+        ],
+        "total_hits": 40,
+        "unique_urls": 38,
+        "seconds": 12.123
+      },
+      "m3": {
+        "attempted": 8,
+        "http_ok": 8,
+        "usable_text": 7,
+        "seconds": 6.028,
+        "pages": [
+          {
+            "url": "https://www.csgb.gov.tr/Media/gm2fekds/asgari-%C3%BCcret-2026.pdf",
+            "status_code": 200,
+            "error": null,
+            "char_count": 0,
+            "metadata": {
+              "title": "",
+              "author": "",
+              "date": "",
+              "sitename": ""
+            },
+            "warc_bytes": 77934,
+            "fetch_seconds": 0.4983,
+            "latency_seconds": 0.5098,
+            "text_head": ""
+          },
+          {
+            "url": "https://ticaret.gov.tr/haberler/2026-yili-asgari-ucretinin-fiyatlama-davranislarina-etkisine-iliskin-basin-aciklamasi",
+            "status_code": 200,
+            "error": null,
+            "char_count": 2028,
+            "metadata": {
+              "title": "2026 YILI ASGARİ ÜCRETİNİN FİYATLAMA DAVRANIŞLARINA ETKİSİNE İLİŞKİN BASIN AÇIKLAMASI",
+              "author": "",
+              "date": "2025-12-24",
+              "sitename": "ticaret.gov.tr"
+            },
+            "warc_bytes": 12105,
+            "fetch_seconds": 0.4615,
+            "latency_seconds": 0.4936,
+            "text_head": "2026 YILI ASGARİ ÜCRETİNİN FİYATLAMA DAVRANIŞLARINA ETKİSİNE İLİŞKİN BASIN AÇIKLAMASI\n24 Aralık 2025\nAsgari Ücret Tespit Komisyonu tarafından yürütülen çalışmalar neticesinde, 2026 yılı asgari ücreti %27 oranında artırılarak, net 28.075 Türk Lirası olarak belirlenmiştir.\nBelirlenen asgari ücretin, ç"
+          },
+          {
+            "url": "https://www.kariyer.net/ik-blog/2026-gunluk-brut-asgari-ucret-detaylari",
+            "status_code": 200,
+            "error": null,
+            "char_count": 5986,
+            "metadata": {
+              "title": "2026 Günlük Brüt Asgari Ücret Detayları",
+              "author": "",
+              "date": "2026-09-25",
+              "sitename": "İK Blog"
+            },
+            "warc_bytes": 31517,
+            "fetch_seconds": 1.2482,
+            "latency_seconds": 1.2936,
+            "text_head": "2026 yılında geçerli olacak günlük brüt asgari ücret 1.101 TL olarak belirlendi. Bu tutar, 1 Ocak 2026 ile 31 Aralık 2026 tarihleri arasında uygulanıyor ve aylık brüt 33.030 TL, aylık net 28.075,50 TL karşılığına denk geliyor. Yeni dönemin işveren maliyetlerine, SGK primlerine ve bordro hesaplamalar"
+          },
+          {
+            "url": "https://tim.org.tr/tr/yeni-asgari-ucret-karari-yayinlandi",
+            "status_code": 200,
+            "error": null,
+            "char_count": 739,
+            "metadata": {
+              "title": "TİM - Türkiye İhracatçılar Meclisi - Yeni Asgari Ücret Kararı Yayınlandı",
+              "author": "",
+              "date": "2025-12-26",
+              "sitename": "Türkiye İhracatçılar Meclisi"
+            },
+            "warc_bytes": 62011,
+            "fetch_seconds": 0.9113,
+            "latency_seconds": 0.9701,
+            "text_head": "Yeni Asgari Ücret Kararı Yayınlandı\nAsgari Ücret Tespit Komisyonu Kararı ile 2026 Yılı İçin Belirlenen Yeni Asgari Ücret Tutarları ve Uygulama Esasları Hakkında Karar uyarınca iş sözleşmesiyle çalışan her türlü işçinin asgari ücretinin belirlenmesine ve asgari ücret desteğinin devamına karar verildi"
+          },
+          {
+            "url": "https://www.gercekhaberci.com/gundem/enag-verilerine-gore-asgari-ucretli-5-yilda-4-kat-fakirlesti/271984",
+            "status_code": 200,
+            "error": null,
+            "char_count": 4068,
+            "metadata": {
+              "title": "ENAG verilerine göre asgari ücretli 5 yılda 4 kat fakirleşti",
+              "author": "",
+              "date": "2026-12-03",
+              "sitename": "Gerçek Haberci | İzmir Son Dakika Haberleri"
+            },
+            "warc_bytes": 40335,
+            "fetch_seconds": 0.536,
+            "latency_seconds": 0.5653,
+            "text_head": "Türkiye İstatistik Kurumu (TÜİK), 2026 yılı kasım ayına ilişkin enflasyon rakamlarını kamuoyuyla paylaştı. Açıklanan verilere göre kasım ayında tüketici fiyatları bir önceki aya göre yüzde 1,11 artarken, yıllık enflasyon oranı yüzde 30,08 olarak kaydedildi. Enflasyon Araştırma Grubu (ENAG) ise aynı "
+          },
+          {
+            "url": "https://www.fotomac.com.tr/haberler/2026/10/05/yeni-yilda-asgari-ucret-ne-kadar-olacak-iste-masadaki-rakamlar",
+            "status_code": 200,
+            "error": null,
+            "char_count": 3895,
+            "metadata": {
+              "title": "Asgari ücret 2027’de kaç TL olacak? Yüzde 20, 25, 30 ve 35 zam hesabı",
+              "author": "",
+              "date": "2026-10-05",
+              "sitename": "Fotomaç"
+            },
+            "warc_bytes": 46665,
+            "fetch_seconds": 0.9918,
+            "latency_seconds": 1.0242,
+            "text_head": "Yeni yılda asgari ücret ne kadar olacak? 2027 yılına sayılı haftalar kala çalışanların gözü yeni maaşın belirleneceği komisyon toplantılarına çevrildi. Aralık ayında başlaması beklenen görüşmeler öncesinde farklı zam oranları üzerinden hesaplamalar yapılırken, net asgari ücretin 36 bin TL'yi aşabile"
+          },
+          {
+            "url": "https://bianet.org/haber/asgari-ucret-9-ayda-6-bin-828-tl-eridi-aclik-sinirinin-9-bin-725-lira-altina-indi-324128",
+            "status_code": 200,
+            "error": null,
+            "char_count": 4586,
+            "metadata": {
+              "title": "Asgari ücret 9 ayda 6 bin 828 TL eridi; açlık sınırının 9 bin 725 lira altına indi",
+              "author": "Bianet",
+              "date": "2026-10-05",
+              "sitename": "Bianet"
+            },
+            "warc_bytes": 17324,
+            "fetch_seconds": 0.4324,
+            "latency_seconds": 0.4536,
+            "text_head": "Türkiye Devrimci İşçi Sendikaları Konfederasyonu Araştırma Merkezi (DİSK-AR), 2026 başında 28 bin 75 TL 50 kuruş olarak belirlenen net asgari ücretin eylül sonunda enflasyon karşısındaki kaybının 6 bin 828 TL'ye ulaştığını açıkladı.\nÇalışma ve Sosyal Güvenlik Bakanlığı 2025'te 22 bin 104 TL olan net"
+          },
+          {
+            "url": "https://www.sondakika.com/politika/haber-dervisoglu-iktidarin-turkiye-yi-asgari-ucret-cehen-20316295",
+            "status_code": 200,
+            "error": null,
+            "char_count": 3728,
+            "metadata": {
+              "title": "Dervişoğlu, iktidarın Türkiye'yi asgari ücret cehennemine çevirdiğini söyledi",
+              "author": "",
+              "date": "2026-10-10",
+              "sitename": "Son Dakika"
+            },
+            "warc_bytes": 23030,
+            "fetch_seconds": 0.6702,
+            "latency_seconds": 0.7181,
+            "text_head": "Dervişoğlu, iktidarın Türkiye'yi asgari ücret cehennemine çevirdiğini söyledi\nGoogle algoritmasına bırakmayın, okuyacağınız haberi siz seçin! Tıkla ve ekle\nİYİ Parti Genel Başkanı Müsavat Dervişoğlu, Ankara'daki Emek Çalıştayı'nda iktidarın Türkiye'yi asgari ücret cehennemine dönüştürdüğünü savundu."
+          }
+        ]
+      },
+      "m5": {
+        "documents": 7,
+        "doc_index": {
+          "d2": "https://ticaret.gov.tr/haberler/2026-yili-asgari-ucretinin-fiyatlama-davranislarina-etkisine-iliskin-basin-aciklamasi",
+          "d3": "https://www.kariyer.net/ik-blog/2026-gunluk-brut-asgari-ucret-detaylari",
+          "d4": "https://tim.org.tr/tr/yeni-asgari-ucret-karari-yayinlandi",
+          "d5": "https://www.gercekhaberci.com/gundem/enag-verilerine-gore-asgari-ucretli-5-yilda-4-kat-fakirlesti/271984",
+          "d6": "https://www.fotomac.com.tr/haberler/2026/10/05/yeni-yilda-asgari-ucret-ne-kadar-olacak-iste-masadaki-rakamlar",
+          "d7": "https://bianet.org/haber/asgari-ucret-9-ayda-6-bin-828-tl-eridi-aclik-sinirinin-9-bin-725-lira-altina-indi-324128",
+          "d8": "https://www.sondakika.com/politika/haber-dervisoglu-iktidarin-turkiye-yi-asgari-ucret-cehen-20316295"
+        },
+        "edges": [],
+        "edge_relations": {},
+        "independent_clusters": 7,
+        "clusters": [
+          {
+            "cluster_id": "cluster_1",
+            "size": 1,
+            "nodes": [
+              "d2"
+            ],
+            "root_url": "https://ticaret.gov.tr/haberler/2026-yili-asgari-ucretinin-fiyatlama-davranislarina-etkisine-iliskin-basin-aciklamasi"
+          },
+          {
+            "cluster_id": "cluster_2",
+            "size": 1,
+            "nodes": [
+              "d3"
+            ],
+            "root_url": "https://www.kariyer.net/ik-blog/2026-gunluk-brut-asgari-ucret-detaylari"
+          },
+          {
+            "cluster_id": "cluster_3",
+            "size": 1,
+            "nodes": [
+              "d4"
+            ],
+            "root_url": "https://tim.org.tr/tr/yeni-asgari-ucret-karari-yayinlandi"
+          },
+          {
+            "cluster_id": "cluster_4",
+            "size": 1,
+            "nodes": [
+              "d5"
+            ],
+            "root_url": "https://www.gercekhaberci.com/gundem/enag-verilerine-gore-asgari-ucretli-5-yilda-4-kat-fakirlesti/271984"
+          },
+          {
+            "cluster_id": "cluster_5",
+            "size": 1,
+            "nodes": [
+              "d6"
+            ],
+            "root_url": "https://www.fotomac.com.tr/haberler/2026/10/05/yeni-yilda-asgari-ucret-ne-kadar-olacak-iste-masadaki-rakamlar"
+          },
+          {
+            "cluster_id": "cluster_6",
+            "size": 1,
+            "nodes": [
+              "d7"
+            ],
+            "root_url": "https://bianet.org/haber/asgari-ucret-9-ayda-6-bin-828-tl-eridi-aclik-sinirinin-9-bin-725-lira-altina-indi-324128"
+          },
+          {
+            "cluster_id": "cluster_7",
+            "size": 1,
+            "nodes": [
+              "d8"
+            ],
+            "root_url": "https://www.sondakika.com/politika/haber-dervisoglu-iktidarin-turkiye-yi-asgari-ucret-cehen-20316295"
+          }
+        ],
+        "pairwise_jaccard": {
+          "d2 <-> d3": 0.0,
+          "d2 <-> d4": 0.0,
+          "d2 <-> d5": 0.0,
+          "d2 <-> d6": 0.0,
+          "d2 <-> d7": 0.0,
+          "d2 <-> d8": 0.0,
+          "d3 <-> d4": 0.0078,
+          "d3 <-> d5": 0.0,
+          "d3 <-> d6": 0.0234,
+          "d3 <-> d7": 0.0078,
+          "d3 <-> d8": 0.0078,
+          "d4 <-> d5": 0.0078,
+          "d4 <-> d6": 0.0,
+          "d4 <-> d7": 0.0,
+          "d4 <-> d8": 0.0,
+          "d5 <-> d6": 0.0234,
+          "d5 <-> d7": 0.0078,
+          "d5 <-> d8": 0.0078,
+          "d6 <-> d7": 0.0078,
+          "d6 <-> d8": 0.0078,
+          "d7 <-> d8": 0.0156
+        },
+        "seconds": 0.0615
+      },
+      "total_seconds": 22.211
+    },
+    {
+      "id": "S3",
+      "lang": "en",
+      "question": "Does Python 3.13 provide an experimental free-threaded build without the GIL?",
+      "m1": {
+        "queries": [
+          "Python 3.13 free-threaded build GIL root facts",
+          "Python 3.13 official release notes GIL threading",
+          "Python 3.13 conflicting reports GIL removal",
+          "Python 3.13 community discussions free-threaded GIL"
+        ],
+        "method": "llm",
+        "seconds": 3.504
+      },
+      "m2": {
+        "searches": [
+          {
+            "query": "Python 3.13 free-threaded build GIL root facts",
+            "count": 10,
+            "unresponsive_engines": [
+              [
+                "duckduckgo news",
+                "Suspended: access denied"
+              ],
+              [
+                "google news",
+                "Suspended: access denied"
+              ],
+              [
+                "reuters",
+                "HTTP error"
+              ]
+            ],
+            "latency_seconds": 2.9584,
+            "urls": [
+              "https://realpython.com/python313-free-threading-jit",
+              "https://docs.python.org/3/whatsnew/3.13.html",
+              "https://medium.com/@kevaldekivadiya2415/python-gil-vs-no-gil-real-fastapi-benchmarks-with-free-threaded-python-3-13-b5751f8d57a2",
+              "https://blog.jetbrains.com/pycharm/2025/07/faster-python-unlocking-the-python-global-interpreter-lock",
+              "https://til.simonwillison.net/python/trying-free-threaded-python",
+              "https://towardsdatascience.com/liberating-performance-with-immutable-dataframes-in-free-threaded-python",
+              "https://www.kubeblogs.com/pythons-biggest-bottleneck-just-got-optional",
+              "https://trent.me/articles/pytorch-and-python-free-threading",
+              "https://lwn.net/Articles/1078367",
+              "https://www.msn.com/en-us/news/other/free-threaded-python-is-no-longer-an-experiment-here-s-what-it-unlocked-in-my-workload/ar-AA2et107"
+            ],
+            "engines": [
+              "google cse",
+              "google cse",
+              "google cse",
+              "google cse",
+              "google cse",
+              "google cse",
+              "google cse",
+              "google cse",
+              "bing news",
+              "bing news"
+            ]
+          },
+          {
+            "query": "Python 3.13 official release notes GIL threading",
+            "count": 10,
+            "unresponsive_engines": [
+              [
+                "bing news",
+                "parsing error"
+              ],
+              [
+                "duckduckgo news",
+                "Suspended: access denied"
+              ],
+              [
+                "google news",
+                "Suspended: access denied"
+              ],
+              [
+                "reuters",
+                "Suspended: HTTP error"
+              ]
+            ],
+            "latency_seconds": 2.9671,
+            "urls": [
+              "https://docs.python.org/3.13/howto/free-threading-python.html",
+              "https://docs.python.org/3/whatsnew/3.13.html",
+              "https://arc.dev/employer-blog/python-gil",
+              "https://docs.python.org/3/c-api/threads.html",
+              "https://medium.com/@backendbyeli/threads-async-and-processes-in-python-3-13-finally-a-clear-answer-ba74f84c8adf",
+              "https://github.com/facebookresearch/faiss/issues/5418",
+              "https://dev.to/aaron_rose_0787cc8b4775a0/the-secret-life-of-python-gil-secrets-pythons-threading-mystery-10bh",
+              "https://www.youtube.com/watch",
+              "https://docs.python.org/3/howto/free-threading-python.html",
+              "https://docs.python.org/3.13/whatsnew/3.13.html"
+            ],
+            "engines": [
+              "google cse",
+              "google cse",
+              "google cse",
+              "google cse",
+              "google cse",
+              "google cse",
+              "google cse",
+              "google cse",
+              "google cse",
+              "duckduckgo"
+            ]
+          },
+          {
+            "query": "Python 3.13 conflicting reports GIL removal",
+            "count": 10,
+            "unresponsive_engines": [
+              [
+                "bing news",
+                "parsing error"
+              ],
+              [
+                "duckduckgo news",
+                "Suspended: access denied"
+              ],
+              [
+                "google news",
+                "Suspended: access denied"
+              ],
+              [
+                "reuters",
+                "HTTP error"
+              ]
+            ],
+            "latency_seconds": 2.9865,
+            "urls": [
+              "https://stackoverflow.com/questions/79040667/in-free-threaded-python-without-the-gil-or-other-locks-can-mutating-an-integer",
+              "https://landing.jobs/blog/get-ready-for-the-new-python-3-13",
+              "https://www.reddit.com/r/programming/comments/1h11lrj/python_dependency_management_is_a_dumpster_fire",
+              "https://docs.python.org/3/contents.html",
+              "https://dev.to/firfircelik/golang-vs-rust-vs-python-battle-of-backend-can",
+              "https://github.com/Nuitka/Nuitka/issues/3409",
+              "https://docs.python.org/3/glossary.html",
+              "https://arc.dev/employer-blog/python-gil",
+              "https://medium.com/@sohail_saifi/python-3-15-made-the-gil-optional-turning-it-off-can-make-your-code-slower-97e7b917a7bc",
+              "https://realpython.com/python-gil"
+            ],
+            "engines": [
+              "google cse",
+              "google cse",
+              "google cse",
+              "google cse",
+              "google cse",
+              "google cse",
+              "google cse",
+              "brave.news",
+              "brave.news",
+              "brave.news"
+            ]
+          },
+          {
+            "query": "Python 3.13 community discussions free-threaded GIL",
+            "count": 10,
+            "unresponsive_engines": [
+              [
+                "duckduckgo",
+                "CAPTCHA"
+              ],
+              [
+                "duckduckgo news",
+                "Suspended: access denied"
+              ],
+              [
+                "google news",
+                "Suspended: access denied"
+              ],
+              [
+                "reuters",
+                "Suspended: HTTP error"
+              ]
+            ],
+            "latency_seconds": 3.0165,
+            "urls": [
+              "https://medium.com/@sohail_saifi/free-threaded-python-quietly-turns-the-gil-back-on-74771c674c04",
+              "https://docs.python.org/3.13/howto/free-threading-python.html",
+              "https://blog.jetbrains.com/pycharm/2025/07/faster-python-unlocking-the-python-global-interpreter-lock",
+              "https://github.com/Kludex/uvicorn/discussions/2830",
+              "https://www.serveracademy.com/blog/python-gil-benchmark-free-threading",
+              "https://www.openmp.org/2026/python-subcomittee",
+              "https://stackoverflow.com/questions/79009542/python-3-13-with-free-thread-is-slow",
+              "https://dev.to/epam_india_python/python-313-the-gateway-to-high-performance-multithreading-without-gil-1dm7",
+              "https://www.youtube.com/watch",
+              "https://lwn.net/Articles/1078367"
+            ],
+            "engines": [
+              "google cse",
+              "google cse",
+              "google cse",
+              "google cse",
+              "google cse",
+              "google cse",
+              "google cse",
+              "google cse",
+              "google cse",
+              "bing news"
+            ]
+          }
+        ],
+        "total_hits": 40,
+        "unique_urls": 34,
+        "seconds": 11.928
+      },
+      "m3": {
+        "attempted": 8,
+        "http_ok": 5,
+        "usable_text": 5,
+        "seconds": 8.488,
+        "pages": [
+          {
+            "url": "https://realpython.com/python313-free-threading-jit",
+            "status_code": 403,
+            "error": "HTTP 403",
+            "char_count": 0,
+            "metadata": {},
+            "warc_bytes": 3151,
+            "fetch_seconds": 0.4565,
+            "latency_seconds": 0.4574,
+            "text_head": ""
+          },
+          {
+            "url": "https://docs.python.org/3/whatsnew/3.13.html",
+            "status_code": 200,
+            "error": null,
+            "char_count": 114153,
+            "metadata": {
+              "title": "What’s New In Python 3.13",
+              "author": "",
+              "date": "2024-10-07",
+              "sitename": "Python documentation"
+            },
+            "warc_bytes": 73004,
+            "fetch_seconds": 0.5988,
+            "latency_seconds": 1.5564,
+            "text_head": "What’s New In Python 3.13\n- Editors:\n  Adam Turner and Thomas Wouters\nThis article explains the new features in Python 3.13, compared to 3.12. Python 3.13 was released on October 7, 2024. For full details, see the changelog.\nSee also\nPEP 719 – Python 3.13 Release Schedule\nSummary – Release Highlight"
+          },
+          {
+            "url": "https://medium.com/@kevaldekivadiya2415/python-gil-vs-no-gil-real-fastapi-benchmarks-with-free-threaded-python-3-13-b5751f8d57a2",
+            "status_code": 403,
+            "error": "HTTP 403",
+            "char_count": 0,
+            "metadata": {},
+            "warc_bytes": 2521,
+            "fetch_seconds": 0.3845,
+            "latency_seconds": 0.3865,
+            "text_head": ""
+          },
+          {
+            "url": "https://blog.jetbrains.com/pycharm/2025/07/faster-python-unlocking-the-python-global-interpreter-lock",
+            "status_code": 200,
+            "error": null,
+            "char_count": 24507,
+            "metadata": {
+              "title": "Faster Python: Unlocking the Python Global Interpreter Lock",
+              "author": "Evgenia Verbina",
+              "date": "2026-07-14",
+              "sitename": "The JetBrains Blog"
+            },
+            "warc_bytes": 36389,
+            "fetch_seconds": 2.5738,
+            "latency_seconds": 2.609,
+            "text_head": "Faster Python: Unlocking the Python Global Interpreter Lock\nWhat is Python’s Global Interpreter Lock (GIL)?\n“Global Interpreter Lock” (or “GIL”) is a familiar term in the Python community. It is a well-known Python feature. But what exactly is a GIL?\nIf you have experience with other programming lan"
+          },
+          {
+            "url": "https://til.simonwillison.net/python/trying-free-threaded-python",
+            "status_code": 200,
+            "error": null,
+            "char_count": 6392,
+            "metadata": {
+              "title": "Trying out free-threaded Python on macOS",
+              "author": "",
+              "date": "2024-07-12",
+              "sitename": "til.simonwillison.net"
+            },
+            "warc_bytes": 6417,
+            "fetch_seconds": 0.6282,
+            "latency_seconds": 0.6445,
+            "text_head": "Inspired by py-free-threading.github.io I decided to try out a beta of Python 3.13 with the new free-threaded mode enabled, which removes the GIL.\nI chose to use the macOS installer to get a pre-built binary. I downloaded and ran the macOS installer from www.python.org/downloads/release/python-3130b"
+          },
+          {
+            "url": "https://towardsdatascience.com/liberating-performance-with-immutable-dataframes-in-free-threaded-python",
+            "status_code": 403,
+            "error": "HTTP 403",
+            "char_count": 0,
+            "metadata": {},
+            "warc_bytes": 2075,
+            "fetch_seconds": 0.4344,
+            "latency_seconds": 0.4354,
+            "text_head": ""
+          },
+          {
+            "url": "https://www.kubeblogs.com/pythons-biggest-bottleneck-just-got-optional",
+            "status_code": 200,
+            "error": null,
+            "char_count": 11411,
+            "metadata": {
+              "title": "Python’s Biggest Bottleneck Just Got Optional: Meet the GIL-Free Era!",
+              "author": "Krupakar Reddy",
+              "date": "2025-04-07",
+              "sitename": "KubeBlogs - DevOps and Cloud content"
+            },
+            "warc_bytes": 14088,
+            "fetch_seconds": 0.6311,
+            "latency_seconds": 0.648,
+            "text_head": "On this page\nPython’s Biggest Bottleneck Just Got Optional: Meet the GIL-Free Era!\nAre you experiencing performance bottlenecks in your Python applications? Have you wondered why your multi-threaded Python code doesn't fully utilize all CPU cores? The answer lies in Python's Global Interpreter Lock "
+          },
+          {
+            "url": "https://trent.me/articles/pytorch-and-python-free-threading",
+            "status_code": 200,
+            "error": null,
+            "char_count": 112647,
+            "metadata": {
+              "title": "PyTorch and Python Free-Threading",
+              "author": "Trent Nelson",
+              "date": "2025-02-13",
+              "sitename": "Trent Nelson"
+            },
+            "warc_bytes": 132211,
+            "fetch_seconds": 1.1539,
+            "latency_seconds": 1.7508,
+            "text_head": "GPT.generate() variants\n2025-02-10 20:47:17,958 - INFO - Loaded /mnt/raid1/trent/src/parallelopedia/data/model_19072.pt checkpoint in 0.463 seconds.\n2025-02-10 20:47:17,965 - INFO - Initialized GPT model in 0.007 seconds.\n2025-02-10 20:47:18,191 - INFO - Loaded model weights in 0.226 seconds.\n<froze"
+          }
+        ]
+      },
+      "m5": {
+        "documents": 5,
+        "doc_index": {
+          "d2": "https://docs.python.org/3/whatsnew/3.13.html",
+          "d4": "https://blog.jetbrains.com/pycharm/2025/07/faster-python-unlocking-the-python-global-interpreter-lock",
+          "d5": "https://til.simonwillison.net/python/trying-free-threaded-python",
+          "d7": "https://www.kubeblogs.com/pythons-biggest-bottleneck-just-got-optional",
+          "d8": "https://trent.me/articles/pytorch-and-python-free-threading"
+        },
+        "edges": [
+          {
+            "a": "d2",
+            "b": "d4",
+            "relation": "K4_ExplicitAttribution",
+            "weight": 0.85
+          },
+          {
+            "a": "d2",
+            "b": "d5",
+            "relation": "K4_ExplicitAttribution",
+            "weight": 0.85
+          },
+          {
+            "a": "d2",
+            "b": "d7",
+            "relation": "K4_ExplicitAttribution",
+            "weight": 0.85
+          },
+          {
+            "a": "d2",
+            "b": "d8",
+            "relation": "K4_ExplicitAttribution",
+            "weight": 0.85
+          }
+        ],
+        "edge_relations": {
+          "K4_ExplicitAttribution": 4
+        },
+        "independent_clusters": 1,
+        "clusters": [
+          {
+            "cluster_id": "cluster_1",
+            "size": 5,
+            "nodes": [
+              "d5",
+              "d4",
+              "d2",
+              "d8",
+              "d7"
+            ],
+            "root_url": "https://til.simonwillison.net/python/trying-free-threaded-python"
+          }
+        ],
+        "pairwise_jaccard": {
+          "d2 <-> d4": 0.0,
+          "d2 <-> d5": 0.0,
+          "d2 <-> d7": 0.0,
+          "d2 <-> d8": 0.0,
+          "d4 <-> d5": 0.0078,
+          "d4 <-> d7": 0.0078,
+          "d4 <-> d8": 0.0,
+          "d5 <-> d7": 0.0,
+          "d5 <-> d8": 0.0,
+          "d7 <-> d8": 0.0
+        },
+        "seconds": 0.4433
+      },
+      "total_seconds": 24.369
+    },
+    {
+      "id": "S4",
+      "lang": "en",
+      "question": "Did the James Webb Space Telescope detect carbon dioxide in the atmosphere of exoplanet WASP-39b?",
+      "m1": {
+        "queries": [
+          "James Webb Space Telescope WASP-39b carbon dioxide detection official sources",
+          "James Webb Space Telescope WASP-39b carbon dioxide detection conflicting reports",
+          "James Webb Space Telescope WASP-39b carbon dioxide detection root facts",
+          "Official reports James Webb Space Telescope WASP-39b carbon dioxide detection"
+        ],
+        "method": "llm",
+        "seconds": 3.968
+      },
+      "m2": {
+        "searches": [
+          {
+            "query": "James Webb Space Telescope WASP-39b carbon dioxide detection official sources",
+            "count": 10,
+            "unresponsive_engines": [
+              [
+                "duckduckgo",
+                "CAPTCHA"
+              ],
+              [
+                "duckduckgo news",
+                "Suspended: access denied"
+              ],
+              [
+                "google news",
+                "Suspended: access denied"
+              ],
+              [
+                "reuters",
+                "HTTP error"
+              ]
+            ],
+            "latency_seconds": 2.947,
+            "urls": [
+              "https://www.aa.com.tr/en/science-technology/nasa-makes-landmark-discovery-of-carbon-dioxide-in-atmosphere-of-extra-solar-planet/2670169",
+              "https://www.jpl.nasa.gov/news/nasas-webb-detects-carbon-dioxide-in-exoplanet-atmosphere",
+              "https://www.esa.int/articles/about-us/directorates/science/webb/webb-detects-carbon-dioxide-in-exoplanet-atmosphere",
+              "https://science.nasa.gov/asset/webb/exoplanet-wasp-39-b-nirspec-transmission-spectrum",
+              "https://www.nature.com/articles/s41586-022-05269-w",
+              "https://www.science.org/content/article/carbon-dioxide-detected-around-alien-world-first-time",
+              "https://www.planetary.org/articles/jwst-carbon-dioxide-discovery-earth-like-worlds",
+              "https://www.imperial.ac.uk/news/241459/new-exoplanet-exploration-begins-with-remarkable",
+              "https://phys.org/news/2022-08-james-webb-space-telescope-unequivocal.html",
+              "https://www.abc.net.au/news/science/2022-11-24/james-webb-telescope-exoplanet-molecules-transformed-sunlight/101688920"
+            ],
+            "engines": [
+              "bing news",
+              "google cse",
+              "google cse",
+              "google cse",
+              "google cse",
+              "google cse",
+              "google cse",
+              "google cse",
+              "google cse",
+              "google cse"
+            ]
+          },
+          {
+            "query": "James Webb Space Telescope WASP-39b carbon dioxide detection conflicting reports",
+            "count": 10,
+            "unresponsive_engines": [
+              [
+                "duckduckgo",
+                "CAPTCHA"
+              ],
+              [
+                "duckduckgo news",
+                "Suspended: access denied"
+              ],
+              [
+                "google news",
+                "Suspended: access denied"
+              ],
+              [
+                "reuters",
+                "Suspended: HTTP error"
+              ]
+            ],
+            "latency_seconds": 3.092,
+            "urls": [
+              "https://www.aa.com.tr/en/science-technology/nasa-makes-landmark-discovery-of-carbon-dioxide-in-atmosphere-of-extra-solar-planet/2670169",
+              "https://iopscience.iop.org/article/10.3847/2041-8213/ad2682/pdf",
+              "https://www.pnas.org/doi/10.1073/pnas.2416188122",
+              "https://arxiv.org/pdf/2504.12946",
+              "https://www.pas.va/content/dam/casinapioiv/pas/pdf-volumi/scripta-varia/sv155pas.pdf",
+              "https://www.aanda.org/articles/aa/pdf/2026/10/aa59782-26.pdf",
+              "https://kclpure.kcl.ac.uk/portal/files/381345332/hydrocarbonHazesOnTemperate_Liu_GoldVoR.pdf",
+              "https://astronews.com.tr/makaleler",
+              "https://www.researchgate.net/publication/418066119_What's_in_Your_Transit_A_Path_to_More_Science_from_Exoplanet_Transit_Data",
+              "https://science.nasa.gov/missions/webb/nasas-webb-detects-carbon-dioxide-in-exoplanet-atmosphere"
+            ],
+            "engines": [
+              "bing news",
+              "google cse",
+              "google cse",
+              "google cse",
+              "google cse",
+              "google cse",
+              "google cse",
+              "google cse",
+              "google cse",
+              "brave.news"
+            ]
+          },
+          {
+            "query": "James Webb Space Telescope WASP-39b carbon dioxide detection root facts",
+            "count": 10,
+            "unresponsive_engines": [
+              [
+                "duckduckgo",
+                "CAPTCHA"
+              ],
+              [
+                "duckduckgo news",
+                "Suspended: access denied"
+              ],
+              [
+                "google news",
+                "Suspended: access denied"
+              ],
+              [
+                "reuters",
+                "HTTP error"
+              ]
+            ],
+            "latency_seconds": 2.9774,
+            "urls": [
+              "https://www.msn.com/en-gb/science/chemistry/stranger-than-fiction-jwst-uncovers-heavy-water-signal-on-hot-alien-world-wasp-39b/ar-AA299lQV",
+              "https://www.ecoticias.com/en/the-james-webb-space-telescope-traced-the-wasp-17b-atmosphere-1300-light-years-away-and-the-giant-planets-outline-is-not-the-perfect-circle-that-models-had-assumed-because-one-side-is-puffed-up-b/53544",
+              "https://www.aa.com.tr/en/science-technology/nasa-makes-landmark-discovery-of-carbon-dioxide-in-atmosphere-of-extra-solar-planet/2670169",
+              "https://www.nature.com/articles/s41586-022-05269-w",
+              "https://pmc.ncbi.nlm.nih.gov/articles/PMC9946832",
+              "https://www.nature.com/articles/s41586-022-05590-4",
+              "https://www.esa.int/ESA_Multimedia/Images/2022/11/WASP-39_b_atmospheric_composition_NIRSpec_PRISM",
+              "https://hal.science/hal-04233255v1/file/2211.10490.pdf",
+              "https://art.torvergata.it/bitstream/2108/316796/1/s41586-022-05591-3.pdf",
+              "https://www.research-collection.ethz.ch/bitstreams/bce27dd2-96d8-4a03-a170-4f0d624d7fa8/download"
+            ],
+            "engines": [
+              "bing news",
+              "bing news",
+              "bing news",
+              "google cse",
+              "google cse",
+              "google cse",
+              "google cse",
+              "google cse",
+              "google cse",
+              "google cse"
+            ]
+          },
+          {
+            "query": "Official reports James Webb Space Telescope WASP-39b carbon dioxide detection",
+            "count": 10,
+            "unresponsive_engines": [
+              [
+                "duckduckgo",
+                "CAPTCHA"
+              ],
+              [
+                "duckduckgo news",
+                "Suspended: access denied"
+              ],
+              [
+                "google news",
+                "Suspended: access denied"
+              ],
+              [
+                "reuters",
+                "Suspended: HTTP error"
+              ]
+            ],
+            "latency_seconds": 3.0824,
+            "urls": [
+              "https://www.aa.com.tr/en/science-technology/nasa-makes-landmark-discovery-of-carbon-dioxide-in-atmosphere-of-extra-solar-planet/2670169",
+              "https://www.jpl.nasa.gov/news/nasas-webb-detects-carbon-dioxide-in-exoplanet-atmosphere",
+              "https://hub.jhu.edu/2025/03/17/webb-telescope-carbon-dioxide-exoplanet",
+              "https://www.esa.int/articles/about-us/directorates/science/webb/webb-detects-carbon-dioxide-in-exoplanet-atmosphere",
+              "https://news.ucsc.edu/2022/11/exoplanet-spectra",
+              "https://www.nature.com/articles/s41586-022-05269-w",
+              "https://www.aura-astronomy.org/blog/2022/08/25/stsci-nasas-webb-detects-carbon-dioxide-in-exoplanet-atmosphere",
+              "https://www.reddit.com/r/space/comments/wxfiy1/nasas_webb_detects_carbon_dioxide_in_exoplanet",
+              "https://exoplanetes.umontreal.ca/en/an-exoplanet-atmosphere-as-never-seen-before",
+              "https://wasp-planets.net/category/james-webb-space-telescope"
+            ],
+            "engines": [
+              "bing news",
+              "google cse",
+              "google cse",
+              "google cse",
+              "google cse",
+              "google cse",
+              "google cse",
+              "google cse",
+              "google cse",
+              "google cse"
+            ]
+          }
+        ],
+        "total_hits": 40,
+        "unique_urls": 33,
+        "seconds": 12.099
+      },
+      "m3": {
+        "attempted": 8,
+        "http_ok": 6,
+        "usable_text": 6,
+        "seconds": 13.165,
+        "pages": [
+          {
+            "url": "https://www.aa.com.tr/en/science-technology/nasa-makes-landmark-discovery-of-carbon-dioxide-in-atmosphere-of-extra-solar-planet/2670169",
+            "status_code": 0,
+            "error": "RemoteProtocolError: multiple Transfer-Encoding headers",
+            "char_count": 0,
+            "metadata": {},
+            "warc_bytes": 0,
+            "fetch_seconds": 0.6109,
+            "latency_seconds": 0.6109,
+            "text_head": ""
+          },
+          {
+            "url": "https://www.jpl.nasa.gov/news/nasas-webb-detects-carbon-dioxide-in-exoplanet-atmosphere",
+            "status_code": 200,
+            "error": null,
+            "char_count": 5621,
+            "metadata": {
+              "title": "NASA’s Webb Detects Carbon Dioxide in Exoplanet Atmosphere",
+              "author": "Jet Propulsion Laboratory https; Www Jpl Nasa Gov",
+              "date": "2022-08-25",
+              "sitename": "NASA Jet Propulsion Laboratory (JPL)"
+            },
+            "warc_bytes": 73311,
+            "fetch_seconds": 1.4222,
+            "latency_seconds": 1.4693,
+            "text_head": "NASA’s James Webb Space Telescope has captured the first clear evidence for carbon dioxide in the atmosphere of a planet outside the solar system. This observation of a gas giant planet orbiting a Sun-like star 700 light-years away provides important insights into the composition and formation of th"
+          },
+          {
+            "url": "https://www.esa.int/articles/about-us/directorates/science/webb/webb-detects-carbon-dioxide-in-exoplanet-atmosphere",
+            "status_code": 200,
+            "error": null,
+            "char_count": 7620,
+            "metadata": {
+              "title": "Webb detects carbon dioxide in exoplanet atmosphere",
+              "author": "",
+              "date": "2022-08-01",
+              "sitename": "ESA"
+            },
+            "warc_bytes": 19037,
+            "fetch_seconds": 2.3509,
+            "latency_seconds": 2.4872,
+            "text_head": "stay updated\nSubscribe to our newsletter to receive the latest news, mission updates, and exclusive insights directly in your inbox. Be the first to know about our upcoming projects and breakthroughs.\nThe NASA/ESA/CSA James Webb Space Telescope has found definitive evidence for carbon dioxide in the"
+          },
+          {
+            "url": "https://science.nasa.gov/asset/webb/exoplanet-wasp-39-b-nirspec-transmission-spectrum",
+            "status_code": 200,
+            "error": null,
+            "char_count": 5337,
+            "metadata": {
+              "title": "Exoplanet WASP-39 b (NIRSpec Transmission Spectrum)",
+              "author": "Marty McCoy",
+              "date": "2022-08-25",
+              "sitename": "NASA Science"
+            },
+            "warc_bytes": 44271,
+            "fetch_seconds": 1.328,
+            "latency_seconds": 1.3811,
+            "text_head": "1 min read\nExoplanet WASP-39 b (NIRSpec Transmission Spectrum)\nA transmission spectrum of the hot gas giant exoplanet WASP-39 b captured by Webb’s Near-Infrared Spectrograph (NIRSpec) on July 10, 2022, reveals the first clear evidence for carbon dioxide in a planet outside the solar system. This is "
+          },
+          {
+            "url": "https://www.nature.com/articles/s41586-022-05269-w",
+            "status_code": 200,
+            "error": null,
+            "char_count": 55773,
+            "metadata": {
+              "title": "Identification of carbon dioxide in an exoplanet atmosphere",
+              "author": "",
+              "date": "2022-09-02",
+              "sitename": "Nature"
+            },
+            "warc_bytes": 113979,
+            "fetch_seconds": 2.9205,
+            "latency_seconds": 3.0606,
+            "text_head": "Abstract\nCarbon dioxide (CO2) is a key chemical species that is found in a wide range of planetary atmospheres. In the context of exoplanets, CO2 is an indicator of the metal enrichment (that is, elements heavier than helium, also called ‘metallicity’)1,2,3, and thus the formation processes of the p"
+          },
+          {
+            "url": "https://www.science.org/content/article/carbon-dioxide-detected-around-alien-world-first-time",
+            "status_code": 403,
+            "error": "HTTP 403",
+            "char_count": 0,
+            "metadata": {},
+            "warc_bytes": 3269,
+            "fetch_seconds": 0.3526,
+            "latency_seconds": 0.3536,
+            "text_head": ""
+          },
+          {
+            "url": "https://www.planetary.org/articles/jwst-carbon-dioxide-discovery-earth-like-worlds",
+            "status_code": 200,
+            "error": null,
+            "char_count": 7867,
+            "metadata": {
+              "title": "JWST’s carbon dioxide discovery is good news for Earth-like worlds",
+              "author": "",
+              "date": "2022-09-27",
+              "sitename": "The Planetary Society"
+            },
+            "warc_bytes": 21276,
+            "fetch_seconds": 1.1829,
+            "latency_seconds": 1.2203,
+            "text_head": "JWST’s carbon dioxide discovery is good news for Earth-like worlds\nWritten by \nWilliam Balmer\nGraduate research assistant, The Johns Hopkins University Space Telescope Science Institute                                                                                                                   "
+          },
+          {
+            "url": "https://www.imperial.ac.uk/news/241459/new-exoplanet-exploration-begins-with-remarkable",
+            "status_code": 200,
+            "error": null,
+            "char_count": 5591,
+            "metadata": {
+              "title": "New era of exoplanet exploration begins with ‘remarkable’ JWST study of WASP-39b",
+              "author": "Hayley Dunning",
+              "date": "2022-11-22",
+              "sitename": "Imperial College London"
+            },
+            "warc_bytes": 10495,
+            "fetch_seconds": 2.5656,
+            "latency_seconds": 2.5823,
+            "text_head": "New era of exoplanet exploration begins with ‘remarkable’ JWST study of WASP-39b\nStudies of one exoplanet’s atmosphere using James Webb Space Telescope instruments have revealed the detection of new molecules and cloud structures.\nIn a suite of studies across five papers, a large international team "
+          }
+        ]
+      },
+      "m5": {
+        "documents": 6,
+        "doc_index": {
+          "d2": "https://www.jpl.nasa.gov/news/nasas-webb-detects-carbon-dioxide-in-exoplanet-atmosphere",
+          "d3": "https://www.esa.int/articles/about-us/directorates/science/webb/webb-detects-carbon-dioxide-in-exoplanet-atmosphere",
+          "d4": "https://science.nasa.gov/asset/webb/exoplanet-wasp-39-b-nirspec-transmission-spectrum",
+          "d5": "https://www.nature.com/articles/s41586-022-05269-w",
+          "d7": "https://www.planetary.org/articles/jwst-carbon-dioxide-discovery-earth-like-worlds",
+          "d8": "https://www.imperial.ac.uk/news/241459/new-exoplanet-exploration-begins-with-remarkable"
+        },
+        "edges": [
+          {
+            "a": "d2",
+            "b": "d3",
+            "relation": "K4_ExplicitAttribution",
+            "weight": 0.85
+          },
+          {
+            "a": "d2",
+            "b": "d4",
+            "relation": "K1_Publisher",
+            "weight": 1.0
+          },
+          {
+            "a": "d2",
+            "b": "d5",
+            "relation": "K4_ExplicitAttribution",
+            "weight": 0.85
+          },
+          {
+            "a": "d2",
+            "b": "d7",
+            "relation": "K4_ExplicitAttribution",
+            "weight": 0.85
+          },
+          {
+            "a": "d3",
+            "b": "d4",
+            "relation": "K4_ExplicitAttribution",
+            "weight": 0.85
+          },
+          {
+            "a": "d3",
+            "b": "d5",
+            "relation": "K4_ExplicitAttribution",
+            "weight": 0.85
+          },
+          {
+            "a": "d3",
+            "b": "d7",
+            "relation": "K4_ExplicitAttribution",
+            "weight": 0.85
+          },
+          {
+            "a": "d4",
+            "b": "d5",
+            "relation": "K4_ExplicitAttribution",
+            "weight": 0.85
+          },
+          {
+            "a": "d4",
+            "b": "d7",
+            "relation": "K4_ExplicitAttribution",
+            "weight": 0.85
+          },
+          {
+            "a": "d5",
+            "b": "d7",
+            "relation": "K4_ExplicitAttribution",
+            "weight": 0.85
+          },
+          {
+            "a": "d7",
+            "b": "d8",
+            "relation": "K4_ExplicitAttribution",
+            "weight": 0.85
+          }
+        ],
+        "edge_relations": {
+          "K4_ExplicitAttribution": 10,
+          "K1_Publisher": 1
+        },
+        "independent_clusters": 1,
+        "clusters": [
+          {
+            "cluster_id": "cluster_1",
+            "size": 6,
+            "nodes": [
+              "d5",
+              "d4",
+              "d2",
+              "d3",
+              "d8",
+              "d7"
+            ],
+            "root_url": "https://www.esa.int/articles/about-us/directorates/science/webb/webb-detects-carbon-dioxide-in-exoplanet-atmosphere"
+          }
+        ],
+        "pairwise_jaccard": {
+          "d2 <-> d3": 0.4375,
+          "d2 <-> d4": 0.0469,
+          "d2 <-> d5": 0.0156,
+          "d2 <-> d7": 0.0391,
+          "d2 <-> d8": 0.0312,
+          "d3 <-> d4": 0.0391,
+          "d3 <-> d5": 0.0078,
+          "d3 <-> d7": 0.0312,
+          "d3 <-> d8": 0.0156,
+          "d4 <-> d5": 0.0156,
+          "d4 <-> d7": 0.0078,
+          "d4 <-> d8": 0.0,
+          "d5 <-> d7": 0.0078,
+          "d5 <-> d8": 0.0156,
+          "d7 <-> d8": 0.0234
+        },
+        "seconds": 0.1435
+      },
+      "total_seconds": 29.378
+    },
+    {
+      "id": "S5",
+      "lang": "en",
+      "question": "When was the Raspberry Pi 5 released and what was its launch price?",
+      "m1": {
+        "queries": [
+          "When was the Raspberry Pi 5 released",
+          "Raspberry Pi 5 launch price",
+          "official Raspberry Pi 5 release date",
+          "conflicting reports Raspberry Pi 5 launch price"
+        ],
+        "method": "llm",
+        "seconds": 3.435
+      },
+      "m2": {
+        "searches": [
+          {
+            "query": "When was the Raspberry Pi 5 released",
+            "count": 10,
+            "unresponsive_engines": [
+              [
+                "duckduckgo",
+                "CAPTCHA"
+              ],
+              [
+                "duckduckgo news",
+                "Suspended: access denied"
+              ],
+              [
+                "google news",
+                "Suspended: access denied"
+              ],
+              [
+                "reuters",
+                "HTTP error"
+              ]
+            ],
+            "latency_seconds": 4.7173,
+            "urls": [
+              "https://en.wikinews.org/wiki/Wikinews_2020%3A_An_%27Original_reporting%27_year_in_review",
+              "https://www.msn.com/en-us/news/other/here-s-when-a-raspberry-pi-5-could-be-considered-overkill/ar-AA2hZ199",
+              "https://en.wikinews.org/wiki/Gregory_Kurtzer_discusses_plans_for_Rocky_Linux_with_Wikinews_as_Red_Hat_announces_moving_focus_away_from_CentOS",
+              "https://en.wikinews.org/wiki/Red_Hat_to_move_focus_away_from_CentOS_in_favour_of_Stream%3B_CentOS_team_discuss_implications_with_Wikinews",
+              "https://en.wikinews.org/wiki/GitHub_blocks_public_access_to_youtube-dl_after_RIAA_issues_DMCA_notice",
+              "https://www.raspberrypi.com/news/16gb-raspberry-pi-5-on-sale-now-at-120",
+              "https://www.raspberrypi.com/news/introducing-raspberry-pi-5",
+              "https://raspberry.tips/en/raspberrypi-einsteiger/raspberry-pi-models-comparison-2026-pi-5-pi-4-zero",
+              "https://community.element14.com/products/raspberry-pi/b/blog/posts/announcing-the-raspberry-pi-5-with-16gb-ram",
+              "https://edatec.cn/rpi-forum/software/1311.html"
+            ],
+            "engines": [
+              "wikinews",
+              "bing news",
+              "wikinews",
+              "wikinews",
+              "wikinews",
+              "google cse",
+              "google cse",
+              "google cse",
+              "google cse",
+              "google cse"
+            ]
+          },
+          {
+            "query": "Raspberry Pi 5 launch price",
+            "count": 10,
+            "unresponsive_engines": [
+              [
+                "duckduckgo",
+                "CAPTCHA"
+              ],
+              [
+                "duckduckgo news",
+                "Suspended: access denied"
+              ],
+              [
+                "google news",
+                "Suspended: access denied"
+              ],
+              [
+                "reuters",
+                "Suspended: HTTP error"
+              ]
+            ],
+            "latency_seconds": 2.9152,
+            "urls": [
+              "https://www.engadget.com/2332116/raspberry-pi-5-price-increase",
+              "https://raspberry.tips/en/raspberrypi-infos/raspberry-pi-prices-lifecycle",
+              "https://www.tomshardware.com/raspberry-pi/16gb-raspberry-pi-5-hiked-to-usd385-more-than-triple-its-launch-price-makers-are-already-shifting-to-pico-esp32-for-small-projects-mini-pcs-for-more-ambitious-tasks",
+              "https://www.theregister.com/personal-tech/2026/11/03/raspberry-pi-hikes-prices-again-barely-a-month-after-the-last-round/5307004",
+              "https://www.hackster.io/news/raspberry-pi-hikes-prices-again-with-the-raspberry-pi-5-16gb-hitting-an-eye-watering-385-0d0018c8df23",
+              "https://www.techradar.com/pro/raspberry-pi-5-price-hike-means-the-16gb-model-now-costs-three-times-what-it-did-at-launch-and-of-course-the-global-ram-shortage-is-to-blame",
+              "https://www.pcworld.com/article/3275871/ouch-the-raspberry-pi-5-just-hit-an-eye-watering-385.html",
+              "https://www.raspberrypi.com/news/16gb-raspberry-pi-5-on-sale-now-at-120",
+              "https://www.howtogeek.com/16gb-pi-5-costs-almost-400-mini-pc-should-buy-instead",
+              "https://www.msn.com/en-us/news/other/why-the-raspberry-pi-5-now-costs-three-times-its-launch-price/ar-AA2iW8Oa"
+            ],
+            "engines": [
+              "google cse",
+              "google cse",
+              "google cse",
+              "google cse",
+              "google cse",
+              "google cse",
+              "google cse",
+              "google cse",
+              "google cse",
+              "bing news"
+            ]
+          },
+          {
+            "query": "official Raspberry Pi 5 release date",
+            "count": 10,
+            "unresponsive_engines": [
+              [
+                "duckduckgo",
+                "CAPTCHA"
+              ],
+              [
+                "duckduckgo news",
+                "Suspended: access denied"
+              ],
+              [
+                "google news",
+                "Suspended: access denied"
+              ],
+              [
+                "reuters",
+                "HTTP error"
+              ]
+            ],
+            "latency_seconds": 2.8847,
+            "urls": [
+              "https://raspberry.tips/en/raspberrypi-einsteiger/raspberry-pi-models-comparison-2026-pi-5-pi-4-zero",
+              "https://www.tomshardware.com/raspberry-pi/16gb-raspberry-pi-5-hiked-to-usd385-more-than-triple-its-launch-price-makers-are-already-shifting-to-pico-esp32-for-small-projects-mini-pcs-for-more-ambitious-tasks",
+              "https://www.raspberrypi.com/news/introducing-raspberry-pi-5",
+              "https://jfrog.com/blog/raspberry-pi-5-officially-released",
+              "https://www.reddit.com/r/hardware/comments/16u7lhe/raspberry_pi_5_officially_announced_coming",
+              "https://bret.dk/raspberry-pi-5-faq",
+              "https://www.cytron.io/p-raspberry-pi-5",
+              "https://www.youtube.com/watch",
+              "https://www.elecrow.com/blog/raspberry-pi-5-availability-specs-and-pricing-the-most-in-depth-analysis.html",
+              "https://en.wikinews.org/wiki/Wikinews_2020%3A_An_%27Original_reporting%27_year_in_review"
+            ],
+            "engines": [
+              "google cse",
+              "google cse",
+              "google cse",
+              "google cse",
+              "google cse",
+              "google cse",
+              "google cse",
+              "google cse",
+              "google cse",
+              "wikinews"
+            ]
+          },
+          {
+            "query": "conflicting reports Raspberry Pi 5 launch price",
+            "count": 10,
+            "unresponsive_engines": [
+              [
+                "duckduckgo",
+                "CAPTCHA"
+              ],
+              [
+                "duckduckgo news",
+                "Suspended: access denied"
+              ],
+              [
+                "google news",
+                "Suspended: access denied"
+              ],
+              [
+                "reuters",
+                "Suspended: HTTP error"
+              ]
+            ],
+            "latency_seconds": 3.1208,
+            "urls": [
+              "https://shiftdelete.net/en/raspberry-pi-5-price",
+              "https://www.xda-developers.com/the-latest-price-hike-for-the-16gb-raspberry-pi-5-makes-it-3x-more-expensive-than-on-launch",
+              "https://www.msn.com/en-gb/money/general/16gb-raspberry-pi-5-hiked-to-385-more-than-triple-its-launch-price/ar-AA2gC2l3",
+              "https://www.techspot.com/news/114465-raspberry-pi-5-16gb-now-costs-385-more.html",
+              "https://www.techradar.com/pro/raspberry-pi-5-price-hike-means-the-16gb-model-now-costs-three-times-what-it-did-at-launch-and-of-course-the-global-ram-shortage-is-to-blame",
+              "https://www.theverge.com/tech/1024342/raspberry-pi-5-16gb-price-hike-ram",
+              "https://www.tomshardware.com/reviews/raspberry-pi-5",
+              "https://www.raspberrypi.com/news/cloud-init-on-raspberry-pi-os",
+              "https://forum.level1techs.com/t/raspberry-pi-5-broadcom-bcm2712-4-8gb-ram/201923",
+              "https://fast.io/resources/openclaw-raspberry-pi-5-gaming-native-emulation-performance-agent"
+            ],
+            "engines": [
+              "bing news",
+              "bing news",
+              "bing news",
+              "bing news",
+              "bing news",
+              "bing news",
+              "google cse",
+              "google cse",
+              "google cse",
+              "google cse"
+            ]
+          }
+        ],
+        "total_hits": 40,
+        "unique_urls": 34,
+        "seconds": 13.638
+      },
+      "m3": {
+        "attempted": 8,
+        "http_ok": 2,
+        "usable_text": 1,
+        "seconds": 4.325,
+        "pages": [
+          {
+            "url": "https://en.wikinews.org/wiki/Wikinews_2020%3A_An_%27Original_reporting%27_year_in_review",
+            "status_code": 403,
+            "error": "HTTP 403",
+            "char_count": 0,
+            "metadata": {},
+            "warc_bytes": 461,
+            "fetch_seconds": 0.4848,
+            "latency_seconds": 0.4856,
+            "text_head": ""
+          },
+          {
+            "url": "https://www.msn.com/en-us/news/other/here-s-when-a-raspberry-pi-5-could-be-considered-overkill/ar-AA2hZ199",
+            "status_code": 200,
+            "error": null,
+            "char_count": 0,
+            "metadata": {
+              "title": "MSN",
+              "author": "",
+              "date": "2026-12-06",
+              "sitename": ""
+            },
+            "warc_bytes": 15820,
+            "fetch_seconds": 0.5394,
+            "latency_seconds": 0.5479,
+            "text_head": ""
+          },
+          {
+            "url": "https://en.wikinews.org/wiki/Gregory_Kurtzer_discusses_plans_for_Rocky_Linux_with_Wikinews_as_Red_Hat_announces_moving_focus_away_from_CentOS",
+            "status_code": 403,
+            "error": "HTTP 403",
+            "char_count": 0,
+            "metadata": {},
+            "warc_bytes": 499,
+            "fetch_seconds": 0.4469,
+            "latency_seconds": 0.4489,
+            "text_head": ""
+          },
+          {
+            "url": "https://en.wikinews.org/wiki/Red_Hat_to_move_focus_away_from_CentOS_in_favour_of_Stream%3B_CentOS_team_discuss_implications_with_Wikinews",
+            "status_code": 403,
+            "error": "HTTP 403",
+            "char_count": 0,
+            "metadata": {},
+            "warc_bytes": 490,
+            "fetch_seconds": 0.4411,
+            "latency_seconds": 0.4431,
+            "text_head": ""
+          },
+          {
+            "url": "https://en.wikinews.org/wiki/GitHub_blocks_public_access_to_youtube-dl_after_RIAA_issues_DMCA_notice",
+            "status_code": 403,
+            "error": "HTTP 403",
+            "char_count": 0,
+            "metadata": {},
+            "warc_bytes": 469,
+            "fetch_seconds": 0.4884,
+            "latency_seconds": 0.4904,
+            "text_head": ""
+          },
+          {
+            "url": "https://www.raspberrypi.com/news/16gb-raspberry-pi-5-on-sale-now-at-120",
+            "status_code": 403,
+            "error": "HTTP 403",
+            "char_count": 0,
+            "metadata": {},
+            "warc_bytes": 3197,
+            "fetch_seconds": 0.5732,
+            "latency_seconds": 0.5742,
+            "text_head": ""
+          },
+          {
+            "url": "https://www.raspberrypi.com/news/introducing-raspberry-pi-5",
+            "status_code": 403,
+            "error": "HTTP 403",
+            "char_count": 0,
+            "metadata": {},
+            "warc_bytes": 3179,
+            "fetch_seconds": 0.3921,
+            "latency_seconds": 0.3941,
+            "text_head": ""
+          },
+          {
+            "url": "https://raspberry.tips/en/raspberrypi-einsteiger/raspberry-pi-models-comparison-2026-pi-5-pi-4-zero",
+            "status_code": 200,
+            "error": null,
+            "char_count": 17343,
+            "metadata": {
+              "title": "Raspberry Pi Models 2026: Every Version Compared",
+              "author": "Philipp Schweizer",
+              "date": "2014-07-27",
+              "sitename": "raspberry.tips"
+            },
+            "warc_bytes": 75146,
+            "fetch_seconds": 0.8452,
+            "latency_seconds": 0.9407,
+            "text_head": "Raspberry Pi Models Compared: Every Version (2026)\nFrom the tiny Raspberry Pi Zero 2 W to the Raspberry Pi 5 with 16 GB: there are now more than a dozen Raspberry Pi models, and their names don’t make choosing any easier. This overview covers every model since 2012 with its specifications, compares "
+          }
+        ]
+      },
+      "m5": {
+        "documents": 1,
+        "doc_index": {
+          "d8": "https://raspberry.tips/en/raspberrypi-einsteiger/raspberry-pi-models-comparison-2026-pi-5-pi-4-zero"
+        },
+        "edges": [],
+        "edge_relations": {},
+        "independent_clusters": 1,
+        "clusters": [
+          {
+            "cluster_id": "cluster_1",
+            "size": 1,
+            "nodes": [
+              "d8"
+            ],
+            "root_url": "https://raspberry.tips/en/raspberrypi-einsteiger/raspberry-pi-models-comparison-2026-pi-5-pi-4-zero"
+          }
+        ],
+        "pairwise_jaccard": {},
+        "seconds": 0.0266
+      },
+      "total_seconds": 21.424
+    }
+  ],
+  "run_finished": "2026-12-06T22:34:01"
+}
