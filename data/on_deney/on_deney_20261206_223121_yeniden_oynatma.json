@@ -1,0 +1,684 @@
+{
+  "kaynak_kosu": "on_deney_20261206_223121.json",
+  "sorular": [
+    {
+      "id": "S1",
+      "eski": {
+        "belge": 3,
+        "kume": 2,
+        "kenar": {
+          "K1_Publisher": 1
+        }
+      },
+      "yeni": {
+        "belge": 7,
+        "kume": 6,
+        "kenarlar": [
+          {
+            "a": "d7",
+            "b": "d8",
+            "relation": "K1_Publisher",
+            "signals": [
+              "K1_Publisher"
+            ],
+            "evidence": [
+              "haberturk.com"
+            ]
+          }
+        ],
+        "kumeler": [
+          {
+            "nodes": [
+              "d1"
+            ],
+            "root_url": "https://caymer.erdogan.edu.tr/Files/ckFiles/caymer-erdogan-edu-tr/ADAN-ZYE-CAY.pdf",
+            "root_rule": "belirsiz",
+            "external_agency_root": null
+          },
+          {
+            "nodes": [
+              "d2"
+            ],
+            "root_url": "https://www.tkdk.gov.tr/Content/File/Yayin/Dergi/KirsalKalkinmaSayi-19.pdf",
+            "root_rule": "belirsiz",
+            "external_agency_root": null
+          },
+          {
+            "nodes": [
+              "d3"
+            ],
+            "root_url": "https://www.ktu.edu.tr/dosyalar/iibf_dkb2005.pdf",
+            "root_rule": "belirsiz",
+            "external_agency_root": null
+          },
+          {
+            "nodes": [
+              "d4"
+            ],
+            "root_url": "https://ziraat.isparta.edu.tr/assets/uploads/sites/138/files/tabkon-2019-ozet-bildiri-kitabi-13012020.pdf",
+            "root_rule": "belirsiz",
+            "external_agency_root": null
+          },
+          {
+            "nodes": [
+              "d6"
+            ],
+            "root_url": "https://tubitak.gov.tr/sites/default/files/2023-12/yesil_tyh_gubre_16082023.pdf",
+            "root_rule": "belirsiz",
+            "external_agency_root": null
+          },
+          {
+            "nodes": [
+              "d8",
+              "d7"
+            ],
+            "root_url": "https://www.haberturk.com/2026-yas-cay-alim-fiyati-aciklandi-mi-yas-cay-alim-fiyati-ne-kadar-oldu-3884177",
+            "root_rule": "en erken tarih",
+            "external_agency_root": null
+          }
+        ],
+        "belgeler": {
+          "d1": "https://caymer.erdogan.edu.tr/Files/ckFiles/caymer-erdogan-edu-tr/ADAN-ZYE-CAY.pdf",
+          "d2": "https://www.tkdk.gov.tr/Content/File/Yayin/Dergi/KirsalKalkinmaSayi-19.pdf",
+          "d3": "https://www.ktu.edu.tr/dosyalar/iibf_dkb2005.pdf",
+          "d4": "https://ziraat.isparta.edu.tr/assets/uploads/sites/138/files/tabkon-2019-ozet-bildiri-kitabi-13012020.pdf",
+          "d6": "https://tubitak.gov.tr/sites/default/files/2023-12/yesil_tyh_gubre_16082023.pdf",
+          "d7": "https://www.haberturk.com/2026-yas-cay-alim-fiyati-aciklandi-mi-yas-cay-alim-fiyati-ne-kadar-oldu-3884177",
+          "d8": "https://www.haberturk.com/yas-cay-alim-fiyati-2026-yas-cay-alim-fiyati-aciklandi-mi-yas-cay-kilogram-fiyati-ne-kadar-tarim-ve-orman-bakanligi-aciklamasi-3884260"
+        }
+      },
+      "sayfalar": [
+        {
+          "url": "https://caymer.erdogan.edu.tr/Files/ckFiles/caymer-erdogan-edu-tr/ADAN-ZYE-CAY.pdf",
+          "tur": "pdf",
+          "karakter": 1364144,
+          "hata": null,
+          "eski_karakter": 0
+        },
+        {
+          "url": "https://www.tkdk.gov.tr/Content/File/Yayin/Dergi/KirsalKalkinmaSayi-19.pdf",
+          "tur": "pdf",
+          "karakter": 272147,
+          "hata": null,
+          "eski_karakter": 0
+        },
+        {
+          "url": "https://www.ktu.edu.tr/dosyalar/iibf_dkb2005.pdf",
+          "tur": "pdf",
+          "karakter": 1537933,
+          "hata": null,
+          "eski_karakter": 133843
+        },
+        {
+          "url": "https://ziraat.isparta.edu.tr/assets/uploads/sites/138/files/tabkon-2019-ozet-bildiri-kitabi-13012020.pdf",
+          "tur": "pdf",
+          "karakter": 712856,
+          "hata": null,
+          "eski_karakter": 0
+        },
+        {
+          "url": "https://webdosya.csb.gov.tr/db/cem/icerikler/collesmesozluk-20211108120304.pdf",
+          "durum": "WARC yok (getirilemedi)"
+        },
+        {
+          "url": "https://tubitak.gov.tr/sites/default/files/2023-12/yesil_tyh_gubre_16082023.pdf",
+          "tur": "pdf",
+          "karakter": 519722,
+          "hata": null,
+          "eski_karakter": 0
+        },
+        {
+          "url": "https://www.haberturk.com/2026-yas-cay-alim-fiyati-aciklandi-mi-yas-cay-alim-fiyati-ne-kadar-oldu-3884177",
+          "tur": "html",
+          "karakter": 1813,
+          "hata": null,
+          "eski_karakter": 1813
+        },
+        {
+          "url": "https://www.haberturk.com/yas-cay-alim-fiyati-2026-yas-cay-alim-fiyati-aciklandi-mi-yas-cay-kilogram-fiyati-ne-kadar-tarim-ve-orman-bakanligi-aciklamasi-3884260",
+          "tur": "html",
+          "karakter": 1688,
+          "hata": null,
+          "eski_karakter": 1688
+        }
+      ]
+    },
+    {
+      "id": "S2",
+      "eski": {
+        "belge": 7,
+        "kume": 7,
+        "kenar": {}
+      },
+      "yeni": {
+        "belge": 8,
+        "kume": 8,
+        "kenarlar": [],
+        "kumeler": [
+          {
+            "nodes": [
+              "d1"
+            ],
+            "root_url": "https://www.csgb.gov.tr/Media/gm2fekds/asgari-%C3%BCcret-2026.pdf",
+            "root_rule": "belirsiz",
+            "external_agency_root": null
+          },
+          {
+            "nodes": [
+              "d2"
+            ],
+            "root_url": "https://ticaret.gov.tr/haberler/2026-yili-asgari-ucretinin-fiyatlama-davranislarina-etkisine-iliskin-basin-aciklamasi",
+            "root_rule": "en erken tarih",
+            "external_agency_root": null
+          },
+          {
+            "nodes": [
+              "d3"
+            ],
+            "root_url": "https://www.kariyer.net/ik-blog/2026-gunluk-brut-asgari-ucret-detaylari",
+            "root_rule": "en erken tarih",
+            "external_agency_root": null
+          },
+          {
+            "nodes": [
+              "d4"
+            ],
+            "root_url": "https://tim.org.tr/tr/yeni-asgari-ucret-karari-yayinlandi",
+            "root_rule": "en erken tarih",
+            "external_agency_root": null
+          },
+          {
+            "nodes": [
+              "d5"
+            ],
+            "root_url": "https://www.gercekhaberci.com/gundem/enag-verilerine-gore-asgari-ucretli-5-yilda-4-kat-fakirlesti/271984",
+            "root_rule": "en erken tarih",
+            "external_agency_root": null
+          },
+          {
+            "nodes": [
+              "d6"
+            ],
+            "root_url": "https://www.fotomac.com.tr/haberler/2026/10/05/yeni-yilda-asgari-ucret-ne-kadar-olacak-iste-masadaki-rakamlar",
+            "root_rule": "en erken tarih",
+            "external_agency_root": null
+          },
+          {
+            "nodes": [
+              "d7"
+            ],
+            "root_url": "https://bianet.org/haber/asgari-ucret-9-ayda-6-bin-828-tl-eridi-aclik-sinirinin-9-bin-725-lira-altina-indi-324128",
+            "root_rule": "en erken tarih",
+            "external_agency_root": null
+          },
+          {
+            "nodes": [
+              "d8"
+            ],
+            "root_url": "https://www.sondakika.com/politika/haber-dervisoglu-iktidarin-turkiye-yi-asgari-ucret-cehen-20316295",
+            "root_rule": "en erken tarih",
+            "external_agency_root": null
+          }
+        ],
+        "belgeler": {
+          "d1": "https://www.csgb.gov.tr/Media/gm2fekds/asgari-%C3%BCcret-2026.pdf",
+          "d2": "https://ticaret.gov.tr/haberler/2026-yili-asgari-ucretinin-fiyatlama-davranislarina-etkisine-iliskin-basin-aciklamasi",
+          "d3": "https://www.kariyer.net/ik-blog/2026-gunluk-brut-asgari-ucret-detaylari",
+          "d4": "https://tim.org.tr/tr/yeni-asgari-ucret-karari-yayinlandi",
+          "d5": "https://www.gercekhaberci.com/gundem/enag-verilerine-gore-asgari-ucretli-5-yilda-4-kat-fakirlesti/271984",
+          "d6": "https://www.fotomac.com.tr/haberler/2026/10/05/yeni-yilda-asgari-ucret-ne-kadar-olacak-iste-masadaki-rakamlar",
+          "d7": "https://bianet.org/haber/asgari-ucret-9-ayda-6-bin-828-tl-eridi-aclik-sinirinin-9-bin-725-lira-altina-indi-324128",
+          "d8": "https://www.sondakika.com/politika/haber-dervisoglu-iktidarin-turkiye-yi-asgari-ucret-cehen-20316295"
+        }
+      },
+      "sayfalar": [
+        {
+          "url": "https://www.csgb.gov.tr/Media/gm2fekds/asgari-%C3%BCcret-2026.pdf",
+          "tur": "pdf",
+          "karakter": 1867,
+          "hata": null,
+          "eski_karakter": 0
+        },
+        {
+          "url": "https://ticaret.gov.tr/haberler/2026-yili-asgari-ucretinin-fiyatlama-davranislarina-etkisine-iliskin-basin-aciklamasi",
+          "tur": "html",
+          "karakter": 2028,
+          "hata": null,
+          "eski_karakter": 2028
+        },
+        {
+          "url": "https://www.kariyer.net/ik-blog/2026-gunluk-brut-asgari-ucret-detaylari",
+          "tur": "html",
+          "karakter": 5986,
+          "hata": null,
+          "eski_karakter": 5986
+        },
+        {
+          "url": "https://tim.org.tr/tr/yeni-asgari-ucret-karari-yayinlandi",
+          "tur": "html",
+          "karakter": 739,
+          "hata": null,
+          "eski_karakter": 739
+        },
+        {
+          "url": "https://www.gercekhaberci.com/gundem/enag-verilerine-gore-asgari-ucretli-5-yilda-4-kat-fakirlesti/271984",
+          "tur": "html",
+          "karakter": 4068,
+          "hata": null,
+          "eski_karakter": 4068
+        },
+        {
+          "url": "https://www.fotomac.com.tr/haberler/2026/10/05/yeni-yilda-asgari-ucret-ne-kadar-olacak-iste-masadaki-rakamlar",
+          "tur": "html",
+          "karakter": 3895,
+          "hata": null,
+          "eski_karakter": 3895
+        },
+        {
+          "url": "https://bianet.org/haber/asgari-ucret-9-ayda-6-bin-828-tl-eridi-aclik-sinirinin-9-bin-725-lira-altina-indi-324128",
+          "tur": "html",
+          "karakter": 4586,
+          "hata": null,
+          "eski_karakter": 4586
+        },
+        {
+          "url": "https://www.sondakika.com/politika/haber-dervisoglu-iktidarin-turkiye-yi-asgari-ucret-cehen-20316295",
+          "tur": "html",
+          "karakter": 3728,
+          "hata": null,
+          "eski_karakter": 3728
+        }
+      ]
+    },
+    {
+      "id": "S3",
+      "eski": {
+        "belge": 5,
+        "kume": 1,
+        "kenar": {
+          "K4_ExplicitAttribution": 4
+        }
+      },
+      "yeni": {
+        "belge": 5,
+        "kume": 3,
+        "kenarlar": [
+          {
+            "a": "d2",
+            "b": "d4",
+            "relation": "K4_ExplicitAttribution",
+            "signals": [
+              "K4_ExplicitAttribution"
+            ],
+            "evidence": [
+              "bağlantı -> python.org"
+            ]
+          },
+          {
+            "a": "d2",
+            "b": "d5",
+            "relation": "K4_ExplicitAttribution",
+            "signals": [
+              "K4_ExplicitAttribution"
+            ],
+            "evidence": [
+              "bağlantı -> python.org"
+            ]
+          },
+          {
+            "a": "d4",
+            "b": "d5",
+            "relation": "K4_ExplicitAttribution",
+            "signals": [
+              "K4_ExplicitAttribution"
+            ],
+            "evidence": [
+              "bağlantı -> simonwillison.net"
+            ]
+          }
+        ],
+        "kumeler": [
+          {
+            "nodes": [
+              "d5",
+              "d2",
+              "d4"
+            ],
+            "root_url": "https://docs.python.org/3/whatsnew/3.13.html",
+            "root_rule": "atıf",
+            "external_agency_root": null
+          },
+          {
+            "nodes": [
+              "d7"
+            ],
+            "root_url": "https://www.kubeblogs.com/pythons-biggest-bottleneck-just-got-optional",
+            "root_rule": "en erken tarih",
+            "external_agency_root": null
+          },
+          {
+            "nodes": [
+              "d8"
+            ],
+            "root_url": "https://trent.me/articles/pytorch-and-python-free-threading",
+            "root_rule": "en erken tarih",
+            "external_agency_root": null
+          }
+        ],
+        "belgeler": {
+          "d2": "https://docs.python.org/3/whatsnew/3.13.html",
+          "d4": "https://blog.jetbrains.com/pycharm/2025/07/faster-python-unlocking-the-python-global-interpreter-lock",
+          "d5": "https://til.simonwillison.net/python/trying-free-threaded-python",
+          "d7": "https://www.kubeblogs.com/pythons-biggest-bottleneck-just-got-optional",
+          "d8": "https://trent.me/articles/pytorch-and-python-free-threading"
+        }
+      },
+      "sayfalar": [
+        {
+          "url": "https://realpython.com/python313-free-threading-jit",
+          "tur": "html",
+          "karakter": 0,
+          "hata": "HTTP 403",
+          "eski_karakter": 0
+        },
+        {
+          "url": "https://docs.python.org/3/whatsnew/3.13.html",
+          "tur": "html",
+          "karakter": 114153,
+          "hata": null,
+          "eski_karakter": 114153
+        },
+        {
+          "url": "https://medium.com/@kevaldekivadiya2415/python-gil-vs-no-gil-real-fastapi-benchmarks-with-free-threaded-python-3-13-b5751f8d57a2",
+          "tur": "html",
+          "karakter": 0,
+          "hata": "HTTP 403",
+          "eski_karakter": 0
+        },
+        {
+          "url": "https://blog.jetbrains.com/pycharm/2025/07/faster-python-unlocking-the-python-global-interpreter-lock",
+          "tur": "html",
+          "karakter": 24507,
+          "hata": null,
+          "eski_karakter": 24507
+        },
+        {
+          "url": "https://til.simonwillison.net/python/trying-free-threaded-python",
+          "tur": "html",
+          "karakter": 6392,
+          "hata": null,
+          "eski_karakter": 6392
+        },
+        {
+          "url": "https://towardsdatascience.com/liberating-performance-with-immutable-dataframes-in-free-threaded-python",
+          "tur": "html",
+          "karakter": 0,
+          "hata": "HTTP 403",
+          "eski_karakter": 0
+        },
+        {
+          "url": "https://www.kubeblogs.com/pythons-biggest-bottleneck-just-got-optional",
+          "tur": "html",
+          "karakter": 11411,
+          "hata": null,
+          "eski_karakter": 11411
+        },
+        {
+          "url": "https://trent.me/articles/pytorch-and-python-free-threading",
+          "tur": "html",
+          "karakter": 112647,
+          "hata": null,
+          "eski_karakter": 112647
+        }
+      ]
+    },
+    {
+      "id": "S4",
+      "eski": {
+        "belge": 6,
+        "kume": 1,
+        "kenar": {
+          "K4_ExplicitAttribution": 10,
+          "K1_Publisher": 1
+        }
+      },
+      "yeni": {
+        "belge": 6,
+        "kume": 3,
+        "kenarlar": [
+          {
+            "a": "d2",
+            "b": "d4",
+            "relation": "K1_Publisher",
+            "signals": [
+              "K1_Publisher"
+            ],
+            "evidence": [
+              "nasa.gov"
+            ]
+          },
+          {
+            "a": "d2",
+            "b": "d7",
+            "relation": "K4_ExplicitAttribution",
+            "signals": [
+              "K4_ExplicitAttribution"
+            ],
+            "evidence": [
+              "bağlantı -> nasa.gov"
+            ]
+          },
+          {
+            "a": "d2",
+            "b": "d8",
+            "relation": "K4_ExplicitAttribution",
+            "signals": [
+              "K4_ExplicitAttribution"
+            ],
+            "evidence": [
+              "bağlantı -> nasa.gov"
+            ]
+          },
+          {
+            "a": "d4",
+            "b": "d7",
+            "relation": "K4_ExplicitAttribution",
+            "signals": [
+              "K4_ExplicitAttribution"
+            ],
+            "evidence": [
+              "bağlantı -> nasa.gov"
+            ]
+          },
+          {
+            "a": "d4",
+            "b": "d8",
+            "relation": "K4_ExplicitAttribution",
+            "signals": [
+              "K4_ExplicitAttribution"
+            ],
+            "evidence": [
+              "bağlantı -> nasa.gov"
+            ]
+          }
+        ],
+        "kumeler": [
+          {
+            "nodes": [
+              "d8",
+              "d2",
+              "d7",
+              "d4"
+            ],
+            "root_url": "https://www.jpl.nasa.gov/news/nasas-webb-detects-carbon-dioxide-in-exoplanet-atmosphere",
+            "root_rule": "atıf",
+            "external_agency_root": null
+          },
+          {
+            "nodes": [
+              "d3"
+            ],
+            "root_url": "https://www.esa.int/articles/about-us/directorates/science/webb/webb-detects-carbon-dioxide-in-exoplanet-atmosphere",
+            "root_rule": "en erken tarih",
+            "external_agency_root": null
+          },
+          {
+            "nodes": [
+              "d5"
+            ],
+            "root_url": "https://www.nature.com/articles/s41586-022-05269-w",
+            "root_rule": "en erken tarih",
+            "external_agency_root": null
+          }
+        ],
+        "belgeler": {
+          "d2": "https://www.jpl.nasa.gov/news/nasas-webb-detects-carbon-dioxide-in-exoplanet-atmosphere",
+          "d3": "https://www.esa.int/articles/about-us/directorates/science/webb/webb-detects-carbon-dioxide-in-exoplanet-atmosphere",
+          "d4": "https://science.nasa.gov/asset/webb/exoplanet-wasp-39-b-nirspec-transmission-spectrum",
+          "d5": "https://www.nature.com/articles/s41586-022-05269-w",
+          "d7": "https://www.planetary.org/articles/jwst-carbon-dioxide-discovery-earth-like-worlds",
+          "d8": "https://www.imperial.ac.uk/news/241459/new-exoplanet-exploration-begins-with-remarkable"
+        }
+      },
+      "sayfalar": [
+        {
+          "url": "https://www.aa.com.tr/en/science-technology/nasa-makes-landmark-discovery-of-carbon-dioxide-in-atmosphere-of-extra-solar-planet/2670169",
+          "durum": "WARC yok (getirilemedi)"
+        },
+        {
+          "url": "https://www.jpl.nasa.gov/news/nasas-webb-detects-carbon-dioxide-in-exoplanet-atmosphere",
+          "tur": "html",
+          "karakter": 5621,
+          "hata": null,
+          "eski_karakter": 5621
+        },
+        {
+          "url": "https://www.esa.int/articles/about-us/directorates/science/webb/webb-detects-carbon-dioxide-in-exoplanet-atmosphere",
+          "tur": "html",
+          "karakter": 7620,
+          "hata": null,
+          "eski_karakter": 7620
+        },
+        {
+          "url": "https://science.nasa.gov/asset/webb/exoplanet-wasp-39-b-nirspec-transmission-spectrum",
+          "tur": "html",
+          "karakter": 5337,
+          "hata": null,
+          "eski_karakter": 5337
+        },
+        {
+          "url": "https://www.nature.com/articles/s41586-022-05269-w",
+          "tur": "html",
+          "karakter": 55773,
+          "hata": null,
+          "eski_karakter": 55773
+        },
+        {
+          "url": "https://www.science.org/content/article/carbon-dioxide-detected-around-alien-world-first-time",
+          "tur": "html",
+          "karakter": 0,
+          "hata": "HTTP 403",
+          "eski_karakter": 0
+        },
+        {
+          "url": "https://www.planetary.org/articles/jwst-carbon-dioxide-discovery-earth-like-worlds",
+          "tur": "html",
+          "karakter": 7867,
+          "hata": null,
+          "eski_karakter": 7867
+        },
+        {
+          "url": "https://www.imperial.ac.uk/news/241459/new-exoplanet-exploration-begins-with-remarkable",
+          "tur": "html",
+          "karakter": 5591,
+          "hata": null,
+          "eski_karakter": 5591
+        }
+      ]
+    },
+    {
+      "id": "S5",
+      "eski": {
+        "belge": 1,
+        "kume": 1,
+        "kenar": {}
+      },
+      "yeni": {
+        "belge": 1,
+        "kume": 1,
+        "kenarlar": [],
+        "kumeler": [
+          {
+            "nodes": [
+              "d8"
+            ],
+            "root_url": "https://raspberry.tips/en/raspberrypi-einsteiger/raspberry-pi-models-comparison-2026-pi-5-pi-4-zero",
+            "root_rule": "en erken tarih",
+            "external_agency_root": null
+          }
+        ],
+        "belgeler": {
+          "d8": "https://raspberry.tips/en/raspberrypi-einsteiger/raspberry-pi-models-comparison-2026-pi-5-pi-4-zero"
+        }
+      },
+      "sayfalar": [
+        {
+          "url": "https://en.wikinews.org/wiki/Wikinews_2020%3A_An_%27Original_reporting%27_year_in_review",
+          "tur": "other",
+          "karakter": 0,
+          "hata": "HTTP 403",
+          "eski_karakter": 0
+        },
+        {
+          "url": "https://www.msn.com/en-us/news/other/here-s-when-a-raspberry-pi-5-could-be-considered-overkill/ar-AA2hZ199",
+          "tur": "html",
+          "karakter": 0,
+          "hata": null,
+          "eski_karakter": 0
+        },
+        {
+          "url": "https://en.wikinews.org/wiki/Gregory_Kurtzer_discusses_plans_for_Rocky_Linux_with_Wikinews_as_Red_Hat_announces_moving_focus_away_from_CentOS",
+          "tur": "other",
+          "karakter": 0,
+          "hata": "HTTP 403",
+          "eski_karakter": 0
+        },
+        {
+          "url": "https://en.wikinews.org/wiki/Red_Hat_to_move_focus_away_from_CentOS_in_favour_of_Stream%3B_CentOS_team_discuss_implications_with_Wikinews",
+          "tur": "other",
+          "karakter": 0,
+          "hata": "HTTP 403",
+          "eski_karakter": 0
+        },
+        {
+          "url": "https://en.wikinews.org/wiki/GitHub_blocks_public_access_to_youtube-dl_after_RIAA_issues_DMCA_notice",
+          "tur": "other",
+          "karakter": 0,
+          "hata": "HTTP 403",
+          "eski_karakter": 0
+        },
+        {
+          "url": "https://www.raspberrypi.com/news/16gb-raspberry-pi-5-on-sale-now-at-120",
+          "tur": "html",
+          "karakter": 0,
+          "hata": "HTTP 403",
+          "eski_karakter": 0
+        },
+        {
+          "url": "https://www.raspberrypi.com/news/introducing-raspberry-pi-5",
+          "tur": "html",
+          "karakter": 0,
+          "hata": "HTTP 403",
+          "eski_karakter": 0
+        },
+        {
+          "url": "https://raspberry.tips/en/raspberrypi-einsteiger/raspberry-pi-models-comparison-2026-pi-5-pi-4-zero",
+          "tur": "html",
+          "karakter": 17343,
+          "hata": null,
+          "eski_karakter": 17343
+        }
+      ]
+    }
+  ]
+}

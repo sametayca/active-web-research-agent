@@ -1,0 +1,895 @@
+{
+  "tarih": "2026-12-06T23:25:17",
+  "aciklama": "Ajans sendikasyonu GELİŞTİRME kümesi (test kümesi değildir; etiketlenmemiş ham malzeme).",
+  "k2_esigi": 0.6,
+  "tohumlar": [
+    {
+      "tohum_url": "https://aa.com.tr/tr/ekonomi/2-palandoken-ekonomi-forumu-guclu-bir-diyalog-ve-isbirligi-platformu-haline-geldi/4149594",
+      "baslik": "2. Palandöken Ekonomi Forumu, güçlü bir diyalog ve işbirliği platformu haline geldi",
+      "tohum_karakter": 2843,
+      "tohum_hata": null,
+      "aday_sayisi": 9,
+      "sayfalar": [
+        {
+          "id": "s1",
+          "url": "https://www.msn.com/tr-tr/finans/ekonomi/2-paland%C3%B6ken-ekonomi-forumu-g%C3%BC%C3%A7l%C3%BC-bir-diyalog-ve-i%C5%9Fbirli%C4%9Fi-platformu-haline-geldi/ar-AA2iXRZ6",
+          "durum_kodu": 200,
+          "hata": "ana metin çıkarılamadı (sayfa JavaScript ile yükleniyor olabilir)",
+          "karakter": 0,
+          "warc_file": "snapshot_1796588725_0d9e432d3721.warc.gz"
+        },
+        {
+          "id": "s2",
+          "url": "https://haber1.com/ekonomi/2-palandoken-ekonomi-forumu-guclu-bir-diyalog-ve-isbirligi-platformu-haline-geldi",
+          "durum_kodu": 200,
+          "hata": null,
+          "karakter": 3128,
+          "warc_file": "snapshot_1796588728_6849876640ac.warc.gz",
+          "tohumla_jaccard": 0.9297,
+          "metindeki_ajans_atiflari": {},
+          "tohumla_kenar": [
+            "K2_LexicalReuse"
+          ],
+          "kanit": [
+            "Jaccard=0.93"
+          ]
+        },
+        {
+          "id": "s3",
+          "url": "https://haber.com/ekonomi/2-palandoken-ekonomi-forumu-basladi-35610",
+          "durum_kodu": 200,
+          "hata": null,
+          "karakter": 3235,
+          "warc_file": "snapshot_1796588729_1a82db3bd612.warc.gz",
+          "tohumla_jaccard": 0.0078,
+          "metindeki_ajans_atiflari": {},
+          "tohumla_kenar": [],
+          "kanit": []
+        },
+        {
+          "id": "s4",
+          "url": "https://collector.com.tr/1032088477",
+          "durum_kodu": 200,
+          "hata": null,
+          "karakter": 254,
+          "warc_file": "snapshot_1796588730_02f27614d621.warc.gz"
+        },
+        {
+          "id": "s5",
+          "url": "https://yirmidort.tv/ekonomi/2-palandoken-ekonomi-forumunda-kuresel-ekonominin-degisen-kurallari-konusuldu-302671",
+          "durum_kodu": 200,
+          "hata": null,
+          "karakter": 5622,
+          "warc_file": "snapshot_1796588732_f5ab88e69b0f.warc.gz",
+          "tohumla_jaccard": 0.0547,
+          "metindeki_ajans_atiflari": {},
+          "tohumla_kenar": [],
+          "kanit": []
+        },
+        {
+          "id": "s6",
+          "url": "https://karar.com/sehir-haberleri/2nci-palandoken-ekonomi-forumu-erzurumda-basladi-erdogandan-yaklasik-60-2088207",
+          "durum_kodu": 200,
+          "hata": null,
+          "karakter": 2270,
+          "warc_file": "snapshot_1796588733_0ccedab50e91.warc.gz",
+          "tohumla_jaccard": 0.0234,
+          "metindeki_ajans_atiflari": {},
+          "tohumla_kenar": [],
+          "kanit": []
+        },
+        {
+          "id": "s7",
+          "url": "https://haberler.com/guncel/erzurum-da-2-palandoken-ekonomi-forumu-nda-turkiye-20495507-haberi",
+          "durum_kodu": 200,
+          "hata": null,
+          "karakter": 4501,
+          "warc_file": "snapshot_1796588735_43f2685d5515.warc.gz",
+          "tohumla_jaccard": 0.0078,
+          "metindeki_ajans_atiflari": {},
+          "tohumla_kenar": [],
+          "kanit": []
+        },
+        {
+          "id": "s8",
+          "url": "https://haber1.com/guncel/2-palandoken-ekonomi-forumunda-turkiye-arap-devletleri-arasindaki-ekonomik-isbirligi-konusuldu",
+          "durum_kodu": 200,
+          "hata": null,
+          "karakter": 4074,
+          "warc_file": "snapshot_1796588740_bd86515e73c5.warc.gz",
+          "tohumla_jaccard": 0.0078,
+          "metindeki_ajans_atiflari": {},
+          "tohumla_kenar": [],
+          "kanit": []
+        }
+      ],
+      "kume_sayisi": 4,
+      "kumeler": [
+        {
+          "nodes": [
+            "s7",
+            "s8",
+            "s2",
+            "tohum"
+          ],
+          "root_source": "s7",
+          "root_rule": "en erken tarih",
+          "external_agency_root": null
+        },
+        {
+          "nodes": [
+            "s3"
+          ],
+          "root_source": "s3",
+          "root_rule": "en erken tarih",
+          "external_agency_root": null
+        },
+        {
+          "nodes": [
+            "s5"
+          ],
+          "root_source": "s5",
+          "root_rule": "en erken tarih",
+          "external_agency_root": null
+        },
+        {
+          "nodes": [
+            "s6"
+          ],
+          "root_source": "s6",
+          "root_rule": "en erken tarih",
+          "external_agency_root": null
+        }
+      ]
+    },
+    {
+      "tohum_url": "https://aa.com.tr/tr/ekonomi/2-palandoken-ekonomi-forumunda-enerji-guvenligi-ve-iklim-hedefleri-konusuldu/4149697",
+      "baslik": "2. Palandöken Ekonomi Forumu'nda enerji güvenliği ve iklim hedefleri konuşuldu",
+      "tohum_karakter": 8458,
+      "tohum_hata": null,
+      "aday_sayisi": 10,
+      "sayfalar": [
+        {
+          "id": "s1",
+          "url": "https://sondakika.com/ekonomi/haber-2-palandoken-ekonomi-forumu-nda-enerji-guvenligi-v-20497453",
+          "durum_kodu": 200,
+          "hata": null,
+          "karakter": 8939,
+          "warc_file": "snapshot_1796588749_0d0688db8fe2.warc.gz",
+          "tohumla_jaccard": 0.9375,
+          "metindeki_ajans_atiflari": {},
+          "tohumla_kenar": [
+            "K2_LexicalReuse"
+          ],
+          "kanit": [
+            "Jaccard=0.94"
+          ]
+        },
+        {
+          "id": "s2",
+          "url": "https://tarikhaber.com/haber/istanbulda-yarin-okullarda-egitime-devam-edilecek-99898",
+          "durum_kodu": 200,
+          "hata": null,
+          "karakter": 678,
+          "warc_file": "snapshot_1796588751_4d1c326e3ee4.warc.gz",
+          "tohumla_jaccard": 0.0,
+          "metindeki_ajans_atiflari": {
+            "aa.com.tr": "Muhabir: Fatma Nur Duman Arı Haber Kaynak : Anadolu Ajansı"
+          },
+          "tohumla_kenar": [
+            "K4_ExplicitAttribution"
+          ],
+          "kanit": [
+            "Muhabir: Fatma Nur Duman Arı Haber Kaynak : Anadolu Ajansı"
+          ]
+        },
+        {
+          "id": "s3",
+          "url": "https://www.msn.com/tr-tr/finans/ekonomi/2-paland%C3%B6ken-ekonomi-forumunda-enerji-g%C3%BCvenli%C4%9Fi-ve-iklim-hedefleri-konu%C5%9Fuldu/ar-AA2iYEdA",
+          "durum_kodu": 200,
+          "hata": "ana metin çıkarılamadı (sayfa JavaScript ile yükleniyor olabilir)",
+          "karakter": 0,
+          "warc_file": "snapshot_1796588752_998ecc27de9c.warc.gz"
+        },
+        {
+          "id": "s4",
+          "url": "https://www.msn.com/tr-tr/finans/ekonomi/2-paland%C3%B6ken-ekonomi-forumu-g%C3%BC%C3%A7l%C3%BC-bir-diyalog-ve-i%C5%9Fbirli%C4%9Fi-platformu-haline-geldi/ar-AA2iXRZ6",
+          "durum_kodu": 200,
+          "hata": "ana metin çıkarılamadı (sayfa JavaScript ile yükleniyor olabilir)",
+          "karakter": 0,
+          "warc_file": "snapshot_1796588753_0d9e432d3721.warc.gz"
+        },
+        {
+          "id": "s5",
+          "url": "https://yerel-haberler.haberturk.com/erzurum-haberleri/2-palandoken-ekonomi-forumu-sona-erdi-119543458",
+          "durum_kodu": 200,
+          "hata": null,
+          "karakter": 3200,
+          "warc_file": "snapshot_1796588754_94f888147da9.warc.gz",
+          "tohumla_jaccard": 0.0312,
+          "metindeki_ajans_atiflari": {},
+          "tohumla_kenar": [],
+          "kanit": []
+        },
+        {
+          "id": "s6",
+          "url": "https://ensondakika.com.tr/palandoken-forumu-nda-enerji-guvenligi-tartisildi/756413",
+          "durum_kodu": 200,
+          "hata": null,
+          "karakter": 8091,
+          "warc_file": "snapshot_1796588755_9e7fcb877ece.warc.gz",
+          "tohumla_jaccard": 0.9297,
+          "metindeki_ajans_atiflari": {},
+          "tohumla_kenar": [
+            "K2_LexicalReuse"
+          ],
+          "kanit": [
+            "Jaccard=0.93"
+          ]
+        },
+        {
+          "id": "s7",
+          "url": "https://ilkses.com.tr/gundem/palandoken-ekonomi-forumu-nda-iklim-ve-enerji-donusumu-masaya-yatirildi-470175",
+          "durum_kodu": 200,
+          "hata": null,
+          "karakter": 5189,
+          "warc_file": "snapshot_1796588756_f6928ea095f6.warc.gz",
+          "tohumla_jaccard": 0.25,
+          "metindeki_ajans_atiflari": {
+            "aa.com.tr": "yeterli hukuki sözleşmeler bulunmuyor.” Kaynak: AA"
+          },
+          "tohumla_kenar": [
+            "K4_ExplicitAttribution"
+          ],
+          "kanit": [
+            "yeterli hukuki sözleşmeler bulunmuyor.” Kaynak: AA"
+          ]
+        },
+        {
+          "id": "s8",
+          "url": "https://alparslandiyari.com/haber/erzurum-daki-forumda-enerji-ve-adil-donusum-tartisildi_84642",
+          "durum_kodu": 200,
+          "hata": null,
+          "karakter": 3683,
+          "warc_file": "snapshot_1796588757_12ee4c19d5b4.warc.gz",
+          "tohumla_jaccard": 0.125,
+          "metindeki_ajans_atiflari": {},
+          "tohumla_kenar": [],
+          "kanit": []
+        }
+      ],
+      "kume_sayisi": 3,
+      "kumeler": [
+        {
+          "nodes": [
+            "tohum",
+            "s1",
+            "s6",
+            "s2",
+            "s7"
+          ],
+          "root_source": "tohum",
+          "root_rule": "atıf",
+          "external_agency_root": null
+        },
+        {
+          "nodes": [
+            "s5"
+          ],
+          "root_source": "s5",
+          "root_rule": "en erken tarih",
+          "external_agency_root": null
+        },
+        {
+          "nodes": [
+            "s8"
+          ],
+          "root_source": "s8",
+          "root_rule": "en erken tarih",
+          "external_agency_root": null
+        }
+      ]
+    },
+    {
+      "tohum_url": "https://aa.com.tr/tr/ekonomi/abd-baskani-trumptan-fed-toplantisi-oncesi-faiz-indirimi-cagrisi/4149715",
+      "baslik": "ABD Başkanı Trump'tan Fed toplantısı öncesi faiz indirimi çağrısı",
+      "tohum_karakter": 1301,
+      "tohum_hata": null,
+      "aday_sayisi": 10,
+      "sayfalar": [
+        {
+          "id": "s1",
+          "url": "https://www.msn.com/tr-tr/finans/ekonomi/abd-ba%C5%9Fkan%C4%B1-trump-tan-fed-toplant%C4%B1s%C4%B1-%C3%B6ncesi-faiz-indirimi-%C3%A7a%C4%9Fr%C4%B1s%C4%B1/ar-AA2iYffZ",
+          "durum_kodu": 200,
+          "hata": "ana metin çıkarılamadı (sayfa JavaScript ile yükleniyor olabilir)",
+          "karakter": 0,
+          "warc_file": "snapshot_1796588767_77f1fc0530e4.warc.gz"
+        },
+        {
+          "id": "s2",
+          "url": "https://ekonomi.haber7.com/ekonomi/haber/3682740-abd-baskani-trumptan-fed-toplantisi-oncesi-faiz-indirimi-cagrisi",
+          "durum_kodu": 429,
+          "hata": "HTTP 429",
+          "karakter": 0,
+          "warc_file": "snapshot_1796588767_3a6facf94a09.warc.gz"
+        },
+        {
+          "id": "s3",
+          "url": "https://finanshatti.com/donald-trumptan-fede-faiz-indirim-cagrisi-zaman-kritik",
+          "durum_kodu": 200,
+          "hata": null,
+          "karakter": 3356,
+          "warc_file": "snapshot_1796588769_f7b43387fd1c.warc.gz",
+          "tohumla_jaccard": 0.0391,
+          "metindeki_ajans_atiflari": {},
+          "tohumla_kenar": [],
+          "kanit": []
+        },
+        {
+          "id": "s4",
+          "url": "https://halktv.com.tr/ekonomi/trumptan-ulkede-enflasyon-yok-faizi-indirin-cagrisi-1062987h",
+          "durum_kodu": 200,
+          "hata": null,
+          "karakter": 1819,
+          "warc_file": "snapshot_1796588770_adf3bf294ce3.warc.gz",
+          "tohumla_jaccard": 0.6172,
+          "metindeki_ajans_atiflari": {},
+          "tohumla_kenar": [
+            "K2_LexicalReuse"
+          ],
+          "kanit": [
+            "Jaccard=0.62"
+          ]
+        },
+        {
+          "id": "s5",
+          "url": "https://cumhuriyet.com.tr/dunya/trump-tan-fed-toplantisi-oncesi-faiz-indirimi-cagrisi-hizla-harekete-gecmeli-2562530",
+          "durum_kodu": 200,
+          "hata": null,
+          "karakter": 1418,
+          "warc_file": "snapshot_1796588771_b1264318cf82.warc.gz",
+          "tohumla_jaccard": 0.7656,
+          "metindeki_ajans_atiflari": {},
+          "tohumla_kenar": [
+            "K2_LexicalReuse"
+          ],
+          "kanit": [
+            "Jaccard=0.77"
+          ]
+        },
+        {
+          "id": "s6",
+          "url": "https://www.evrensel.net/haber/6012759/trump-tan-fed-in-faiz-karari-oncesi-aciklama-kucuk-degil-devasa-bir-faiz-indirimi-istiyoruz",
+          "durum_kodu": 200,
+          "hata": null,
+          "karakter": 1677,
+          "warc_file": "snapshot_1796588772_fd57169ad299.warc.gz",
+          "tohumla_jaccard": 0.1016,
+          "metindeki_ajans_atiflari": {},
+          "tohumla_kenar": [],
+          "kanit": []
+        },
+        {
+          "id": "s7",
+          "url": "https://kantan.news/haber/trumptan-fede-faiz-indirimi-cagrisi",
+          "durum_kodu": 403,
+          "hata": "HTTP 403",
+          "karakter": 0,
+          "warc_file": "snapshot_1796588773_1d0d4fbd0d56.warc.gz"
+        },
+        {
+          "id": "s8",
+          "url": "https://www.habercitv.com.tr/fed-faiz-karari-ne-zaman-trumptan-buyuk-indirim-cagrisi",
+          "durum_kodu": 200,
+          "hata": null,
+          "karakter": 1087,
+          "warc_file": "snapshot_1796588773_d74a41bf5878.warc.gz",
+          "tohumla_jaccard": 0.2891,
+          "metindeki_ajans_atiflari": {},
+          "tohumla_kenar": [],
+          "kanit": []
+        }
+      ],
+      "kume_sayisi": 4,
+      "kumeler": [
+        {
+          "nodes": [
+            "s5",
+            "s4",
+            "tohum"
+          ],
+          "root_source": "s5",
+          "root_rule": "en erken tarih",
+          "external_agency_root": null
+        },
+        {
+          "nodes": [
+            "s3"
+          ],
+          "root_source": "s3",
+          "root_rule": "en erken tarih",
+          "external_agency_root": null
+        },
+        {
+          "nodes": [
+            "s6"
+          ],
+          "root_source": "s6",
+          "root_rule": "en erken tarih",
+          "external_agency_root": null
+        },
+        {
+          "nodes": [
+            "s8"
+          ],
+          "root_source": "s8",
+          "root_rule": "en erken tarih",
+          "external_agency_root": null
+        }
+      ]
+    },
+    {
+      "tohum_url": "https://aa.com.tr/tr/ekonomi/2-palandoken-ekonomi-forumunda-kuresel-ekonominin-degisen-kurallari-konusuldu/4149432",
+      "baslik": "2. Palandöken Ekonomi Forumu'nda küresel ekonominin değişen kuralları konuşuldu",
+      "tohum_karakter": 5908,
+      "tohum_hata": null,
+      "aday_sayisi": 9,
+      "sayfalar": [
+        {
+          "id": "s1",
+          "url": "https://www.msn.com/tr-tr/finans/ekonomi/2-paland%C3%B6ken-ekonomi-forumunda-k%C3%BCresel-ekonominin-de%C4%9Fi%C5%9Fen-kurallar%C4%B1-konu%C5%9Fuldu/ar-AA2iXwA1",
+          "durum_kodu": 200,
+          "hata": "ana metin çıkarılamadı (sayfa JavaScript ile yükleniyor olabilir)",
+          "karakter": 0,
+          "warc_file": "snapshot_1796588783_784129c83cd1.warc.gz"
+        },
+        {
+          "id": "s2",
+          "url": "https://yirmidort.tv/ekonomi/2-palandoken-ekonomi-forumunda-kuresel-ekonominin-degisen-kurallari-konusuldu-302671",
+          "durum_kodu": 200,
+          "hata": null,
+          "karakter": 5622,
+          "warc_file": "snapshot_1796588784_f5ab88e69b0f.warc.gz",
+          "tohumla_jaccard": 0.7969,
+          "metindeki_ajans_atiflari": {},
+          "tohumla_kenar": [
+            "K2_LexicalReuse"
+          ],
+          "kanit": [
+            "Jaccard=0.80"
+          ]
+        },
+        {
+          "id": "s3",
+          "url": "https://www.msn.com/tr-tr/finans/ekonomi/2-paland%C3%B6ken-ekonomi-forumu-nda-k%C3%BCresel-ekonominin-de%C4%9Fi%C5%9Fen-kurallar%C4%B1-konu%C5%9Fuldu/ar-AA2iXwA1",
+          "durum_kodu": 200,
+          "hata": "ana metin çıkarılamadı (sayfa JavaScript ile yükleniyor olabilir)",
+          "karakter": 0,
+          "warc_file": "snapshot_1796588785_116ddb6fcd72.warc.gz"
+        },
+        {
+          "id": "s4",
+          "url": "https://www.haberler.com/ekonomi/2-palandoken-ekonomi-forumu-nda-enerji-guvenligi-20497452-haberi",
+          "durum_kodu": 200,
+          "hata": null,
+          "karakter": 8939,
+          "warc_file": "snapshot_1796588785_425700794c4c.warc.gz",
+          "tohumla_jaccard": 0.0156,
+          "metindeki_ajans_atiflari": {},
+          "tohumla_kenar": [],
+          "kanit": []
+        },
+        {
+          "id": "s5",
+          "url": "https://haberler.com/ekonomi/2-palandoken-ekonomi-forumu-nda-enerji-guvenligi-20497452-haberi",
+          "durum_kodu": 200,
+          "hata": null,
+          "karakter": 8939,
+          "warc_file": "snapshot_1796588786_b887ba561a22.warc.gz",
+          "tohumla_jaccard": 0.0156,
+          "metindeki_ajans_atiflari": {},
+          "tohumla_kenar": [],
+          "kanit": []
+        },
+        {
+          "id": "s6",
+          "url": "https://www.yenisafak.com/ekonomi/turk-islam-ulkeleri-palandokende-erzurum-ekonominin-yeni-bulusma-noktasi-olacak-4880131",
+          "durum_kodu": 200,
+          "hata": null,
+          "karakter": 3616,
+          "warc_file": "snapshot_1796588787_7828bf971769.warc.gz",
+          "tohumla_jaccard": 0.0078,
+          "metindeki_ajans_atiflari": {},
+          "tohumla_kenar": [],
+          "kanit": []
+        },
+        {
+          "id": "s7",
+          "url": "https://yerel-haberler.haberturk.com/erzurum-haberleri/2-palandoken-ekonomi-forumu-sona-erdi-119543458",
+          "durum_kodu": 200,
+          "hata": null,
+          "karakter": 3200,
+          "warc_file": "snapshot_1796588788_94f888147da9.warc.gz",
+          "tohumla_jaccard": 0.0391,
+          "metindeki_ajans_atiflari": {},
+          "tohumla_kenar": [],
+          "kanit": []
+        },
+        {
+          "id": "s8",
+          "url": "https://borsagundem.com.tr/palandoken-ekonomi-forumunda-kuresel-ekonomi-masaya-yatirildi",
+          "durum_kodu": 200,
+          "hata": null,
+          "karakter": 5374,
+          "warc_file": "snapshot_1796588790_c3abdd77ba82.warc.gz",
+          "tohumla_jaccard": 0.8828,
+          "metindeki_ajans_atiflari": {},
+          "tohumla_kenar": [
+            "K2_LexicalReuse"
+          ],
+          "kanit": [
+            "Jaccard=0.88"
+          ]
+        }
+      ],
+      "kume_sayisi": 4,
+      "kumeler": [
+        {
+          "nodes": [
+            "s8",
+            "s2",
+            "tohum"
+          ],
+          "root_source": "s8",
+          "root_rule": "en erken tarih",
+          "external_agency_root": null
+        },
+        {
+          "nodes": [
+            "s5",
+            "s4"
+          ],
+          "root_source": "s5",
+          "root_rule": "en erken tarih",
+          "external_agency_root": null
+        },
+        {
+          "nodes": [
+            "s6"
+          ],
+          "root_source": "s6",
+          "root_rule": "en erken tarih",
+          "external_agency_root": null
+        },
+        {
+          "nodes": [
+            "s7"
+          ],
+          "root_source": "s7",
+          "root_rule": "en erken tarih",
+          "external_agency_root": null
+        }
+      ]
+    },
+    {
+      "tohum_url": "https://aa.com.tr/tr/ekonomi/ticaret-bakani-bolat-turkiye-onemli-bir-uretim-ulkesidir-ve-tedarik-ussudur/4148870",
+      "baslik": "Ticaret Bakanı Bolat: Türkiye, önemli bir üretim ülkesidir ve tedarik üssüdür",
+      "tohum_karakter": 8608,
+      "tohum_hata": null,
+      "aday_sayisi": 5,
+      "sayfalar": [
+        {
+          "id": "s1",
+          "url": "https://istanbulticaretgazetesi.com/bakan-bolattan-ihracat-mesaji-415-milyar-dolarla-hedefimizi-astik",
+          "durum_kodu": 200,
+          "hata": null,
+          "karakter": 8223,
+          "warc_file": "snapshot_1796588798_b5dc699cf07b.warc.gz",
+          "tohumla_jaccard": 0.2812,
+          "metindeki_ajans_atiflari": {},
+          "tohumla_kenar": [],
+          "kanit": []
+        },
+        {
+          "id": "s2",
+          "url": "https://www.dunya.com/ekonomi/bakan-bolat-mal-ve-hizmet-ihracatinda-415-milyar-dolara-ulastik-haberi-849987",
+          "durum_kodu": 200,
+          "hata": null,
+          "karakter": 6055,
+          "warc_file": "snapshot_1796588799_96000c8cb816.warc.gz",
+          "tohumla_jaccard": 0.1875,
+          "metindeki_ajans_atiflari": {},
+          "tohumla_kenar": [],
+          "kanit": []
+        },
+        {
+          "id": "s3",
+          "url": "https://ticaret.gov.tr/haberler/ticaret-bakani-omer-bolat-2-palandoken-ekonomi-forumunda-konustu",
+          "durum_kodu": 200,
+          "hata": null,
+          "karakter": 6118,
+          "warc_file": "snapshot_1796588800_c8666109209a.warc.gz",
+          "tohumla_jaccard": 0.6797,
+          "metindeki_ajans_atiflari": {},
+          "tohumla_kenar": [
+            "K2_LexicalReuse"
+          ],
+          "kanit": [
+            "Jaccard=0.68"
+          ]
+        },
+        {
+          "id": "s4",
+          "url": "https://www.sabah.com.tr/gundem/2026/12/06/turkiye-kuresel-ekonominin-guclu-bir-aktoru-olacak",
+          "durum_kodu": 200,
+          "hata": null,
+          "karakter": 5323,
+          "warc_file": "snapshot_1796588801_6efd538f9a26.warc.gz",
+          "tohumla_jaccard": 0.0547,
+          "metindeki_ajans_atiflari": {},
+          "tohumla_kenar": [],
+          "kanit": []
+        },
+        {
+          "id": "s5",
+          "url": "https://www.dha.com.tr/gundem/bakan-bolat-mal-ve-hizmet-ihracatinin-buyumesi-ekonomimizin-lokomotifi-gorevini-goruyor-2994940",
+          "durum_kodu": 200,
+          "hata": null,
+          "karakter": 6262,
+          "warc_file": "snapshot_1796588802_f7e4e0b4917f.warc.gz",
+          "tohumla_jaccard": 0.1016,
+          "metindeki_ajans_atiflari": {},
+          "tohumla_kenar": [],
+          "kanit": []
+        }
+      ],
+      "kume_sayisi": 5,
+      "kumeler": [
+        {
+          "nodes": [
+            "s3",
+            "tohum"
+          ],
+          "root_source": "s3",
+          "root_rule": "en erken tarih",
+          "external_agency_root": null
+        },
+        {
+          "nodes": [
+            "s1"
+          ],
+          "root_source": "s1",
+          "root_rule": "en erken tarih",
+          "external_agency_root": null
+        },
+        {
+          "nodes": [
+            "s2"
+          ],
+          "root_source": "s2",
+          "root_rule": "en erken tarih",
+          "external_agency_root": null
+        },
+        {
+          "nodes": [
+            "s4"
+          ],
+          "root_source": "s4",
+          "root_rule": "en erken tarih",
+          "external_agency_root": null
+        },
+        {
+          "nodes": [
+            "s5"
+          ],
+          "root_source": "s5",
+          "root_rule": "en erken tarih",
+          "external_agency_root": null
+        }
+      ]
+    },
+    {
+      "tohum_url": "https://aa.com.tr/tr/ekonomi/asya-kalkinma-bankasi-bugune-kadar-turkiyeye-3-1-milyar-dolar-finansman-sagladi/4149526",
+      "baslik": "Asya Kalkınma Bankası bugüne kadar Türkiye'ye 3,1 milyar dolar finansman sağladı",
+      "tohum_karakter": 3457,
+      "tohum_hata": null,
+      "aday_sayisi": 5,
+      "sayfalar": [
+        {
+          "id": "s1",
+          "url": "https://www.sondakika.com/ekonomi/haber-asya-kalkinma-bankasi-turkiye-ye-3-1-milyar-dolarl-20496869",
+          "durum_kodu": 200,
+          "hata": null,
+          "karakter": 4027,
+          "warc_file": "snapshot_1796588811_d250e7034daa.warc.gz",
+          "tohumla_jaccard": 0.8828,
+          "metindeki_ajans_atiflari": {
+            "aa.com.tr": "Forumu devam ediyor. Forum kapsamında, AA muhabirinin sorularını yanıtlayan Mitsuhashi, banka"
+          },
+          "tohumla_kenar": [
+            "K2_LexicalReuse",
+            "K4_ExplicitAttribution"
+          ],
+          "kanit": [
+            "Jaccard=0.88",
+            "Forumu devam ediyor. Forum kapsamında, AA muhabirinin sorularını yanıtlayan Mitsuhashi, banka"
+          ]
+        },
+        {
+          "id": "s2",
+          "url": "https://turkiyedeisdunyasi.com/turkiyeye-31-milyar-dolarlik-finansman-destegi-155416",
+          "durum_kodu": 200,
+          "hata": null,
+          "karakter": 9943,
+          "warc_file": "snapshot_1796588812_e2a7a2f224ed.warc.gz",
+          "tohumla_jaccard": 0.0859,
+          "metindeki_ajans_atiflari": {},
+          "tohumla_kenar": [],
+          "kanit": []
+        },
+        {
+          "id": "s3",
+          "url": "https://www.msn.com/tr-tr/haber/diger/t%C3%BCrkiyeye-31-milyar-dolarl%C4%B1k-asya-finansman%C4%B1-yeni-hedef-demir-yolu-ve-enerji-yat%C4%B1r%C4%B1mlar%C4%B1/ar-AA2iYFY7",
+          "durum_kodu": 200,
+          "hata": "ana metin çıkarılamadı (sayfa JavaScript ile yükleniyor olabilir)",
+          "karakter": 0,
+          "warc_file": "snapshot_1796588813_a4fd9bf4d3e9.warc.gz"
+        },
+        {
+          "id": "s4",
+          "url": "https://www.dunya.com/ekonomi/bakan-simsek-4-uluslararasi-bankayla-51-milyar-dolarlik-10-anlasma-imzaladik-haberi-847367",
+          "durum_kodu": 200,
+          "hata": null,
+          "karakter": 8354,
+          "warc_file": "snapshot_1796588814_7fb1a4b6d146.warc.gz",
+          "tohumla_jaccard": 0.0078,
+          "metindeki_ajans_atiflari": {},
+          "tohumla_kenar": [],
+          "kanit": []
+        },
+        {
+          "id": "s5",
+          "url": "https://www.turkgun.com/ekonomi/bakan-simsek-duyurdu-4-uluslararasi-bankayla-10-anlasma-imzalandi/415587",
+          "durum_kodu": 200,
+          "hata": null,
+          "karakter": 8258,
+          "warc_file": "snapshot_1796588815_25465cab7b4f.warc.gz",
+          "tohumla_jaccard": 0.0156,
+          "metindeki_ajans_atiflari": {},
+          "tohumla_kenar": [],
+          "kanit": []
+        }
+      ],
+      "kume_sayisi": 3,
+      "kumeler": [
+        {
+          "nodes": [
+            "s1",
+            "tohum"
+          ],
+          "root_source": "tohum",
+          "root_rule": "atıf",
+          "external_agency_root": "aa.com.tr"
+        },
+        {
+          "nodes": [
+            "s2"
+          ],
+          "root_source": "s2",
+          "root_rule": "en erken tarih",
+          "external_agency_root": null
+        },
+        {
+          "nodes": [
+            "s5",
+            "s4"
+          ],
+          "root_source": "s5",
+          "root_rule": "en erken tarih",
+          "external_agency_root": null
+        }
+      ]
+    },
+    {
+      "tohum_url": "https://m.aa.com.tr/tr/ekonomi/2-palandoken-ekonomi-forumunda-turk-dunyasi-ekonomi-ve-yatirim-oturumu-duzenlendi/4149431",
+      "baslik": "2. Palandöken Ekonomi Forumu'nda \"Türk Dünyası Ekonomi ve Yatırım Oturumu\" düzenlendi",
+      "tohum_karakter": 11154,
+      "tohum_hata": null,
+      "aday_sayisi": 1,
+      "sayfalar": [
+        {
+          "id": "s1",
+          "url": "https://www.msn.com/tr-tr/finans/ekonomi/2-paland%C3%B6ken-ekonomi-forumunda-t%C3%BCrkiye-arap-devletleri-aras%C4%B1ndaki-ekonomik-i%C5%9Fbirli%C4%9Fi-konu%C5%9Fuldu/ar-AA2iW3lG",
+          "durum_kodu": 200,
+          "hata": "ana metin çıkarılamadı (sayfa JavaScript ile yükleniyor olabilir)",
+          "karakter": 0,
+          "warc_file": "snapshot_1796588824_2c1473f5c27f.warc.gz"
+        }
+      ],
+      "kume_sayisi": 1,
+      "kumeler": [
+        {
+          "nodes": [
+            "tohum"
+          ],
+          "root_source": "tohum",
+          "root_rule": "en erken tarih",
+          "external_agency_root": null
+        }
+      ]
+    },
+    {
+      "tohum_url": "https://aa.com.tr/tr/ekonomi/kuresel-ekonominin-gelecegi-2-palandoken-ekonomi-forumunda-konusulacak/4146362",
+      "baslik": "Küresel ekonominin geleceği 2. Palandöken Ekonomi Forumu'nda konuşulacak",
+      "tohum_karakter": 4507,
+      "tohum_hata": null,
+      "aday_sayisi": 4,
+      "sayfalar": [
+        {
+          "id": "s1",
+          "url": "https://www.msn.com/tr-tr/finans/ekonomi/k%C3%BCresel-ekonominin-gelece%C4%9Fi-2-paland%C3%B6ken-ekonomi-forumunda-konu%C5%9Fulacak/ar-AA2iLY71",
+          "durum_kodu": 200,
+          "hata": "ana metin çıkarılamadı (sayfa JavaScript ile yükleniyor olabilir)",
+          "karakter": 0,
+          "warc_file": "snapshot_1796588832_0710e661f1e4.warc.gz"
+        },
+        {
+          "id": "s2",
+          "url": "https://www.haberler.com/ekonomi/kuresel-ekonominin-gelecegi-2-palandoken-ekonomi-20486411-haberi",
+          "durum_kodu": 200,
+          "hata": null,
+          "karakter": 5205,
+          "warc_file": "snapshot_1796588833_a76a9709d407.warc.gz",
+          "tohumla_jaccard": 0.9531,
+          "metindeki_ajans_atiflari": {},
+          "tohumla_kenar": [
+            "K2_LexicalReuse"
+          ],
+          "kanit": [
+            "Jaccard=0.95"
+          ]
+        },
+        {
+          "id": "s3",
+          "url": "https://turkiyedeisdunyasi.com/kuresel-ekonominin-gelecegi-palandokende-masaya-yatirilacak-154762",
+          "durum_kodu": 200,
+          "hata": null,
+          "karakter": 1732,
+          "warc_file": "snapshot_1796588834_2f2b42d58f24.warc.gz",
+          "tohumla_jaccard": 0.0469,
+          "metindeki_ajans_atiflari": {},
+          "tohumla_kenar": [],
+          "kanit": []
+        },
+        {
+          "id": "s4",
+          "url": "https://www.iha.com.tr/erzurum-haberleri/2-palandoken-ekonomi-forumunun-ana-temasi-belli-oldu-kuresel-belirsizlik-altinda-ermaye-499375762",
+          "durum_kodu": 403,
+          "hata": "HTTP 403",
+          "karakter": 0,
+          "warc_file": "snapshot_1796588835_9a61ac5b5055.warc.gz"
+        }
+      ],
+      "kume_sayisi": 2,
+      "kumeler": [
+        {
+          "nodes": [
+            "s2",
+            "tohum"
+          ],
+          "root_source": "s2",
+          "root_rule": "en erken tarih",
+          "external_agency_root": null
+        },
+        {
+          "nodes": [
+            "s3"
+          ],
+          "root_source": "s3",
+          "root_rule": "en erken tarih",
+          "external_agency_root": null
+        }
+      ]
+    }
+  ]
+}
