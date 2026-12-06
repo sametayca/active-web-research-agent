@@ -1,0 +1,45 @@
+[
+  {
+    "id": "S1",
+    "queries": [
+      "2026 yılı yaş çay alım fiyatı root facts",
+      "2026 yılı yaş çay alım fiyatı resmi kaynaklar",
+      "2026 yılı yaş çay alım fiyatı konusu alternatif raporlar"
+    ]
+  },
+  {
+    "id": "S2",
+    "queries": [
+      "Türkiye 2026 net asgari ücret resmi duyurusu",
+      "2026 Türkiye net asgiri ücret Bakanlık bildiri",
+      "2026 Türkiye net asgiri ücret işçi sendikaları yanıt",
+      "2026 Türkiye net asgiri ücret muhalefet raporu"
+    ]
+  },
+  {
+    "id": "S3",
+    "queries": [
+      "Python 3.13 free-threaded build GIL root facts",
+      "Python 3.13 official release notes GIL threading",
+      "Python 3.13 conflicting reports GIL removal",
+      "Python 3.13 community discussions free-threaded GIL"
+    ]
+  },
+  {
+    "id": "S4",
+    "queries": [
+      "Did the James Webb Space Telescope detect CO2 on WASP-39b?",
+      "official James Webb Space Telescope WASP-39b carbon dioxide detection",
+      "conflicting reports James Webb Space Telescope WASP-39b carbon dioxide"
+    ]
+  },
+  {
+    "id": "S5",
+    "queries": [
+      "When was the Raspberry Pi 5 released",
+      "Raspberry Pi 5 launch price",
+      "official Raspberry Pi 5 release date",
+      "conflicting reports Raspberry Pi 5 launch price"
+    ]
+  }
+]

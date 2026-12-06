@@ -67,7 +67,10 @@ Return ONLY the search queries, one per line. Do not include numbering or explan
 
         lines = []
         for line in text.splitlines():
-            q = line.strip().lstrip("0123456789.-*) ").strip().strip('"')
+            # Yalnızca liste işaretini sil ("1.", "2)", "-", "*"); sorgunun kendisi
+            # rakamla başlayabilir (ör. "2026 yaş çay fiyatı"). Eski lstrip("0123456789...")
+            # Ö7 ön deneyinde yılı da siliyordu.
+            q = re.sub(r'^\s*(?:\d+[.)]\s+|[-*•]\s+)', '', line).strip().strip('"')
             if q:
                 lines.append(q)
         if not lines:
