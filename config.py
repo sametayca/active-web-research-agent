@@ -6,6 +6,8 @@ class AgentConfig(BaseModel):
     searxng_url: str = Field(default="http://localhost:8888/search")
     max_search_results: int = Field(default=10)
     timeout_seconds: float = Field(default=10.0)
+    # M3: tek yanıt için üst sınır (Ö7 ön deneyinde altı PDF toplam 96 MB tuttu)
+    max_response_bytes: int = Field(default=15_000_000)
     
     # LLM Yapılandırması (Ollama)
     ollama_url: str = Field(default="http://localhost:11434/api/generate")

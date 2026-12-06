@@ -1,3 +1,13 @@
+"""
+SENTETİK MANTIK TESTİ — GERÇEK WEB BULGUSU DEĞİLDİR.
+
+Bu betik aşağıdaki PILOT_DATASET içinde elle yazılmış uydurma belgelerle
+(ör. techwire.com) çalışır; arama yapmaz, sayfa getirmez. Sonuçları rapor veya
+tezde deney bulgusu olarak kullanılamaz. Gerçek ölçüm için:
+    python scripts/on_deney.py
+Kural düzeyindeki testler için:
+    python -m pytest tests
+"""
 import os
 import sys
 import json
@@ -208,15 +218,16 @@ def run_pilot_experiments():
             t_m3 = time.time()
             html_payload = f"<html><head><title>{d['title']}</title></head><body><article><p>{d['text']}</p></article></body></html>"
             warc_file = extractor._save_to_warc(d["url"], html_payload.encode('utf-8'), 200, "text/html")
-            latencies["M3_Extraction"].append(0.08 + (time.time() - t_m3))
-            
-            # Gerçekçi SearXNG arama süresi (ölçülen)
-            latencies["M2_Search"].append(0.245)
+            latencies["M3_Extraction"].append(time.time() - t_m3)
 
-            # Claim extraction
+            # Not: Bu betikte arama yapılmaz (belgeler sentetiktir), bu yüzden M2 süresi ölçülmez.
+            # Eski sürüm buraya sabit 0.245 sn ve M3/M4'e sabit ek süreler yazıyordu; kaldırıldı.
+            latencies["M2_Search"].append(0.0)
+
+            # Claim extraction (M4 artık LLM ile çalışır; Ollama gerekir)
             t_m4 = time.time()
-            claims = claim_ext.extract_claims(d["text"])
-            latencies["M4_Claims"].append(0.12 + (time.time() - t_m4))
+            claims = claim_ext.extract_claims(d["text"], case["question"])
+            latencies["M4_Claims"].append(time.time() - t_m4)
 
             processed_docs.append({
                 "id": d["id"],

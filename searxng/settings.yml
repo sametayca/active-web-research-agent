@@ -1,6 +1,17 @@
 # SearXNG yapılandırması (OEC-1060 OSINT ajanı)
 # Varsayılan ayarları kullanır, yalnızca ajanın ihtiyaç duyduklarını değiştirir.
-use_default_settings: true
+use_default_settings:
+  engines:
+    # Ö7 ön deneyinde (06.12.2026) 19 sorgunun hepsinde yanıt vermeyen
+    # (erişim reddi / HTTP hatası), CAPTCHA isteyen veya konu dışı sonuç
+    # döndüren motorlar kapatıldı. Yanıt vermeyen motorlar yine de her
+    # sorguda günlüğe yazılır (M2: unresponsive_engines).
+    remove:
+      - google news      # 19/19 sorguda "access denied"
+      - duckduckgo news  # 19/19 sorguda "access denied"
+      - reuters          # 19/19 sorguda HTTP hatası
+      - duckduckgo       # 10/19 sorguda CAPTCHA
+      - wikinews         # S5'te konu dışı sonuçlar, sayfalar HTTP 403
 
 general:
   instance_name: "OEC-1060 OSINT SearXNG"

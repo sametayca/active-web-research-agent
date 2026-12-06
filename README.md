@@ -135,11 +135,35 @@ python scripts/on_deney_sekiller.py   # JSON'dan şekilleri üretir
 | :--- | :--- |
 | LLM üretim hızı (Qwen2.5-7B, Q4_K_M, RTX 4060) | 46,6–53,0 token/sn; ilk yükleme 9,6 sn; VRAM 4,6 GB |
 | M1 sorgu üretimi | ort. 3,7 sn / soru (3–4 sorgu) |
-| M2 SearXNG araması | ort. 3,1 sn / sorgu; Google News, DuckDuckGo News, Reuters motorları yanıt vermedi |
+| M2 SearXNG araması | ort. 3,1 sn / sorgu; Google News, DuckDuckGo News, Reuters motorları yanıt vermedi (sonradan kapatıldı) |
 | M3 sayfa getirme + çıkarım | 40 sayfanın 28'i HTTP 200, 21'inden kullanılabilir metin; 10 adet HTTP 403, 6 PDF |
 | Uçtan uca süre | ort. 27,7 sn / soru (21,4–41,3 sn) |
 
-Bulunan sorunlar ve düzeltmeler: M1'in sorgu başındaki yılı silmesi (düzeltildi), M3'ün PDF baytlarını metin sanması (düzeltildi), M5'teki K4 kuralının marka adı geçmesini atıf sayması (Bahar'da ele alınacak).
+Bulunan sorunlar ve düzeltmeler: M1'in sorgu başındaki yılı silmesi (düzeltildi), M3'ün PDF baytlarını metin sanması (düzeltildi), M5'teki K4 kuralının marka adı geçmesini atıf sayması (düzeltildi, aşağıya bakın).
+
+### Ön deney sonrası güncellemeler (07.12.2026)
+
+| Modül | Değişiklik |
+| :--- | :--- |
+| M1 | Ollama JSON şeması + Pydantic doğrulama, sorunun diline göre istem, meta ifade temizliği; deneyde kural tabanlı yedek kapalı |
+| M2 | Sürekli hata veren 5 SearXNG motoru kapatıldı (`searxng/settings.yml`, gerekçeleriyle) |
+| M3 | İçerik türü tespiti, PDF için `pdftotext`, 15 MB yanıt sınırı, yalnızca ana metin bağlantıları, hatalı HTTP başlığında urllib yedeği, WARC'tan yeniden işleme |
+| M4 | Pydantic şemalı iddia çıkarımı; sayfada birebir geçmeyen pasajlar atılır |
+| M5 (K4) | Bağlamsal atıf kalıpları (TR/EN), ana metin bağlantısı, ortak ajans kuralı; her kenar kanıt metniyle |
+
+Doğrulama: `pytest` (13 test). Düzeltilen M3/M5, ön deneyin WARC arşivi üzerinde ağa çıkmadan yeniden çalıştırıldı (`scripts/warc_yeniden_oynat.py`). Örneğin S4'te 6 sayfa 1 yerine 3 kümeye ayrıldı. Bu, eski kuralın aşırı birleştirdiğini gösterir; yeni kuralın doğruluğu ise etiketleme sonrasında ölçülecektir.
+
+### Etiketleme ve geliştirme verisi
+
+```bash
+python scripts/etiketleme_hazirla.py --sorular data/sorular.csv   # canlı: sayfa toplar, çift tablosu üretir
+python scripts/etiketleme_hazirla.py --kosu data/on_deney/on_deney_XXXX.json   # arşivden, ağa çıkmadan
+python scripts/kappa.py etiket/S01_ciftler_samet.csv etiket/S01_ciftler_tugba.csv
+python scripts/gelistirme_seti_topla.py <AA haber URL'leri>        # ajans sendikasyonu geliştirme verisi
+```
+
+- Etiketleme kuralları: [`docs/etiketleme_kilavuzu.md`](docs/etiketleme_kilavuzu.md) (v0 taslak; Kural 5 danışmanla kesinleşecek).
+- Geliştirme verisi: [`data/gelistirme/`](data/gelistirme/README.md). 8 AA haberi ve 34 sayfa. **Test kümesi değildir ve etiketlenmemiştir.**
 
 ---
 
