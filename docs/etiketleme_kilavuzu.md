@@ -74,8 +74,20 @@ Sayfalardan biri, konuyla ilgili bilgiyi açıkça diğerinden aldığını beli
 4. Geliştirme bölmesinin geri kalanı iki kişiyle etiketlenir. Test bölmesi tek kişiyle etiketlenir, %20'si ikinci kişiyle denetlenir.
 5. **Test bölmesi etiketleri, eşik ayarı bitene kadar sisteme verilmez.**
 
+**Soru kümesi:** `data/sorular.csv`, Tuğba'nın soru setinin v2 sürümüdür (`IP2/OEC1060_IP2_TestKumesi_Sorular_v2.xlsx`).
+- 40 İngilizce soru ana kümeyi oluşturur. 10 Türkçe soru ayrı raporlanan ek alt kümedir (`alt_kume = tr_ek`).
+- Bölme 15 geliştirme / 35 test sorusudur.
+- Türkçe sorular da aynı kurallarla etiketlenir.
+
+**Excel şablonuyla eşleme:** Excel'deki etiketleme sayfası iki etiket kullanır:
+- `B` = `BAGIMLI_KOPYA` veya `BAGIMLI_ATIF`
+- `I` = `BAGIMSIZ`
+
+Bu, `kappa.py`'nin verdiği "bağımlı/bağımsız" κ değerine karşılık gelir. Kural 5'in duyarlılık analizi için ise depodaki dört etiketli CSV kullanılmalıdır.
+
 ## Değişiklik kaydı
 
 | Sürüm | Tarih | Değişiklik |
 |---|---|---|
 | v0 | 07.12.2026 | İlk taslak; Kural 3'teki "ad geçmesi atıf değildir" notu ve Kural 5, Ö7 ön deney gözlemlerinden eklendi |
+| v0.1 | 09.12.2026 | Soru kümesi v2 (ana küme + Türkçe ek alt küme) ve Excel B/I eşlemesi eklendi |
